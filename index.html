@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kelsey AI harm forecast</title>
+<meta name="description" content="Can we prevent grave harm to patients from AI before it’s too late? A public forecast of the risk, reviewed twice a week.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Old+Standard+TT:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1a1a19);--ink:light-dark(#121212,#ecece8);--mute:light-dark(#585853,#a9a9a2);--plane:light-dark(#d8d8d4,#3a3a37);--plane2:light-dark(#f1f1ef,#232321);--line:light-dark(#cfcfca,#3b3b38);--grey:light-dark(#8f8f89,#74746e);--yel:#ffe600;--field:light-dark(#ffe600,#2b2a1e);--on-field:light-dark(#121212,#ecece8);--paper:light-dark(#ffffff,#f3f0e2);--card:light-dark(#ffffff,#1a1a19)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
+a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+h1,h2,h3{font-weight:600;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,4.9vw,60px);line-height:1.04}
+h1 span{display:block;font-size:clamp(22px,2.5vw,31px);line-height:1.2;letter-spacing:-.01em;margin-bottom:16px}
+h2{font-size:clamp(28px,3.4vw,40px);line-height:1.1}
+h3{font-size:19px;line-height:1.3;letter-spacing:-.01em}
+p{margin:0;max-width:62ch}
+p+p{margin-top:16px}
+ul{list-style:none;margin:0;padding:0}
+.band{padding-block:clamp(44px,6vw,88px);padding-left:max(5vw,18px,env(safe-area-inset-left,0px));padding-right:max(5vw,18px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1120px;margin:0 auto}
+.lede,.first,.thanks p,blockquote p{text-wrap:balance}
+.small{font-size:15px;color:var(--mute);line-height:1.5}
+
+.top{background:var(--field);color:var(--on-field);padding-top:22px}
+.bar{display:flex;justify-content:space-between;gap:16px;font-size:16px;margin-bottom:clamp(28px,5vw,60px)}
+.bar b{font-weight:600}
+.bar a{padding-block:10px;margin-block:-10px}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,5vw,76px);align-items:center}
+.lede{font-size:clamp(20px,2vw,25px);line-height:1.4;margin-top:24px;max-width:32ch;font-weight:500}
+.what{margin-top:18px;max-width:48ch}
+.est{background:var(--card);color:var(--ink);padding:clamp(22px,2.8vw,36px)}
+.est .big{font-size:clamp(64px,8vw,104px);font-weight:600;letter-spacing:-.045em;line-height:.95;margin:0 0 16px -.05em}
+.est p{font-size:17px;line-height:1.5}
+.scale{position:relative;height:16px;background:var(--plane);margin-top:62px}
+.scale i{position:absolute;top:0;bottom:0;background:var(--grey)}
+.scale em{position:absolute;top:-7px;bottom:-7px;width:14px;margin-left:-7px;background:var(--yel);box-shadow:inset 0 0 0 1.5px #121212}
+.scale span{position:absolute;bottom:28px;transform:translateX(-50%);white-space:nowrap;font-weight:600;font-size:15px;line-height:1.3}
+.ends{display:flex;justify-content:space-between;font-size:14px;color:var(--mute);margin-top:6px}
+.keys{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:14px}
+.est .keys p{font-size:15px;line-height:1.4;margin:0}
+.keys b{display:block;font-weight:600}
+
+.story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:20px clamp(28px,5vw,76px)}
+.ask{border-top:2px solid var(--ink);padding-top:26px;margin-top:clamp(48px,6.5vw,84px)}
+.ask:first-child{margin-top:0}
+
+.cond{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px clamp(24px,3.4vw,48px);margin-top:30px}
+.cond h3{margin-bottom:6px}
+.cond li{padding:12px 0;border-top:1px solid var(--line);font-size:16px;line-height:1.35}
+.cond h3+ul li:first-child{border-top-color:var(--ink)}
+.lvl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px;margin-top:8px;max-width:220px}
+.lvl i{height:9px;background:var(--plane)}
+.lvl i.on{background:var(--yel);box-shadow:inset 0 0 0 1.5px #121212}
+
+.run{margin:32px 0 0}
+.plot{position:relative;height:210px;border-bottom:1.5px solid var(--ink);background:linear-gradient(var(--line),var(--line)) 0 0/100% 1px no-repeat,linear-gradient(var(--line),var(--line)) 0 50%/100% 1px no-repeat}
+.plot svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.plot span{position:absolute;font-size:14px;line-height:1.2;color:var(--mute)}
+.plot .now{color:var(--ink);font-weight:600;font-size:16px}
+.plot em{position:absolute;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:var(--yel);box-shadow:inset 0 0 0 1.5px #121212}
+.run figcaption{font-size:15px;color:var(--mute);line-height:1.5;margin-top:12px}
+
+.watch{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,3.4vw,48px);margin-top:30px}
+.watch li{border-top:1px solid var(--line);padding:16px 0 20px;font-size:16px;line-height:1.5}
+.watch h3{margin-bottom:4px}
+
+.why{background:light-dark(#121212,#0c0c0b);color:#fff}
+.why .first{font-size:clamp(22px,2.4vw,29px);line-height:1.35;letter-spacing:-.01em;font-weight:500;max-width:34ch}
+.why .first+p{margin-top:24px}
+blockquote{margin:0}
+blockquote p{font-size:clamp(20px,2vw,24px);line-height:1.35;letter-spacing:-.01em;font-weight:500}
+blockquote footer{font-size:16px;line-height:1.5;margin-top:12px;opacity:.85}
+
+.kels{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:36px clamp(32px,5vw,76px);align-items:start}
+.kels h2{margin-bottom:22px}
+.her{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1.2fr);gap:22px;align-items:start;margin-bottom:34px}
+.her figure,.photo{margin:0}
+.photo{margin-top:30px}
+.her img,.photo img{display:block;width:100%;height:auto}
+.her figcaption,.photo figcaption{font-size:14px;margin-top:10px;line-height:1.45;color:var(--mute)}
+.her blockquote{border-top:2px solid var(--ink);padding-top:14px}
+.sheet{background:var(--paper);color:#161616;font:16.5px/1.5 "Old Standard TT","Times New Roman",serif;padding:26px clamp(20px,2.6vw,34px) 28px;box-shadow:0 0 0 1px #0000001a,0 18px 40px -18px #0006}
+.sheet .head{display:flex;justify-content:space-between;gap:12px;font-size:14px;border-bottom:1px solid #161616;padding-bottom:6px;margin-bottom:20px}
+.sheet strong{display:block;text-align:center;font-size:20px;margin-bottom:12px}
+.sheet p+p{margin-top:0;text-indent:1.2em}
+.sheet mark{background:var(--yel);color:inherit;padding:1px 0}
+.sheet .sig{display:flex;justify-content:space-between;gap:12px;margin-top:12px;font-size:15px}
+.sheet .sig span:last-child{font-variant:small-caps}
+.letter{margin:0}
+.letter figcaption{font-size:14px;margin-top:12px;line-height:1.45;color:var(--mute)}
+.thanks{background:var(--field);color:var(--on-field)}
+.thanks p{font-size:clamp(22px,2.6vw,32px);line-height:1.3;letter-spacing:-.015em;font-weight:500;max-width:40ch}
+
+.go{display:inline-block;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;padding:13px 22px;margin-top:26px}
+.go:hover{text-decoration:underline}
+.end{font-size:16px;padding-block:32px}
+.end .wrap{display:flex;justify-content:space-between;gap:14px 40px;flex-wrap:wrap}
+.end p+p{margin:0}
+.end .small{max-width:40ch}
+
+@media(max-width:860px){
+ .hero,.story,.kels{grid-template-columns:minmax(0,1fr)}
+ body{font-size:17px}
+}
+@media(max-width:560px){
+ .cond,.watch{grid-template-columns:minmax(0,1fr)}
+ .her{grid-template-columns:minmax(0,.8fr) minmax(0,1fr)}
+}
+</style>
+</head>
+<body>
+<header class="band top"><div class="wrap">
+ <div class="bar"><b>Kelsey</b><a href="forecast.html">Full forecast</a></div>
+ <div class="hero">
+  <div>
+   <h1><span>Healthcare in the Age of AI</span> Can we prevent grave harm to patients from AI before it’s too late?</h1>
+   <p class="lede">AI has entered healthcare so fast that it is tempting to answer with a flat “no.”</p>
+   <p class="what">In 2023, 38% of US physicians used AI in their practice. By early 2026, <a href="https://www.ama-assn.org/system/files/physician-ai-sentiment-report.pdf">72% did</a>, with no signs of slowing momentum. While many doctors and healthcare workers, researchers, and policymakers are trying to prevent avoidable harm, it remains to be seen whether their efforts will be enough… or if it hasn’t happened already.</p>
+   <p class="what">Kelsey (this project) explores the question with a public forecast: the risk of a severe event in the US, one of the largest and most exposed healthcare systems in the world.</p>
+  </div>
+  <section class="est" aria-label="The estimate">
+   <p class="big">1 in 3</p>
+   <p>That is an informed estimate of the chance that, by the end of December 2028, a serious case of patient harm linked to AI makes national news in the United States, is investigated by an authority, and forces institutions to respond.</p>
+   <div class="scale" role="img" aria-label="Scale from 0 to 100 percent. Reading of December 24, 2026: 35 percent. Low case: 5 to 10 percent. High case: 60 to 80 percent."><i style="left:5%;width:5%"></i><i style="left:60%;width:20%"></i><em style="left:35.3%"></em><span style="left:35.3%">35% on December 24, 2026</span></div>
+   <div class="ends"><span>0%</span><span>100%</span></div>
+   <div class="keys"><p><b>5 to 10%</b>if hospitals watched the AI they use</p><p><b>60 to 80%</b>if nobody inside watched and many outside did</p></div>
+  </section>
+ </div>
+</div></header>
+
+<main>
+<section class="band"><div class="wrap story">
+ <h2>What “too late” means here</h2>
+ <div>
+  <p>“Too late” means that no strong, meaningful regulation or preventive measures were in place in time to prevent avoidable harm before the end of December 2028. Kelsey forecasts a serious case that comes to light and forces institutions to respond. One patient is enough. By then, for that patient, it is too late, even if it might spur regulators, decision makers, and hospitals into action.</p>
+  <p>This project assumes it may have happened already without anyone seeing it. Early signals, open cases, and yellow and deep red flags are also popping up, without a definitive answer on whether they meet this project’s working definition.</p>
+  <p>The US Food and Drug Administration (FDA) cleared 691 medical devices with AI between 1995 and 2023. <a href="https://doi.org/10.1001/jamahealthforum.2025.3351">Reports sent to the agency</a> about 36 of them include 30 injuries and one death. A report does not prove that the AI was the cause; so far (updated December 24, 2026), this project has not found a case in which someone with authority concluded that AI used in care gravely harmed a patient.</p>
+  <p>The next two years, amid the massive uptake of AI tools by consumers, industry, and very much the healthcare world, are a unique window of opportunity for meaningful action. Hopefully, within this time frame (arbitrarily set to end in December 2028), Kelsey’s forecast will go down as more comprehensive measures are put in place. And if it goes up before a definitive case, it may spur those with the power to intervene into action.</p>
+ </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+
+ <div class="ask story">
+  <h2>What would have to go wrong?</h2>
+  <div>
+   <p>We will only know exactly how it happened afterward. What we can see today is whether the safeguards are in place, so Kelsey scores ten conditions. The more a bar is filled, the more that condition raises the estimate.</p>
+   <div class="cond">
+    <div>
+     <h3>Is anyone checking from the inside?</h3>
+     <ul data-l="cond">
+      <li data-n="4">Hospitals do not keep watch over the AI they use</li>
+      <li data-n="3">States do not require them to</li>
+      <li data-n="3">Accreditors do not require it either</li>
+      <li data-n="3">Staff use AI tools that no one approved</li>
+      <li data-n="3">Problems with AI are not reported</li>
+      <li data-n="3">Companies say little about how their AI works</li>
+     </ul>
+    </div>
+    <div>
+     <h3>Could a case come to light?</h3>
+     <ul data-l="cond">
+      <li data-n="2">Lawsuits open the records</li>
+      <li data-n="2">Safety investigators take up cases</li>
+      <li data-n="2">Attorneys general and agencies step in</li>
+      <li data-n="3">Lawmakers are looking for answers</li>
+     </ul>
+    </div>
+   </div>
+   <p class="small" style="margin-top:24px">The second list raises the estimate because Kelsey forecasts a public case. A case that comes to light can change the rules. A harm that no one sees cannot.</p>
+  </div>
+ </div>
+
+ <div class="ask story">
+  <h2>Can we see it coming?</h2>
+  <div>
+   <p>We do not know yet, and finding out is part of the project. An AI model, Claude, searches the public sources and sets the scores under written rules. That makes this an AI forecasting the harm that AI could do. The forecast may be wrong for a number of reasons, from gaps in the public record to the judgments built into its formula, and it is under constant improvement.</p>
+   <p>In the first five weeks, which began as a trial run, no score has changed, so the estimate has stayed at 35%. From January on, it will slowly fall as less time is left, even if nothing else changes.</p>
+   <figure class="run">
+    <div class="plot" role="img" aria-label="Thirteen readings from November 16 to December 24, 2026, all at 35 percent, on a scale from 0 to 100 percent that runs until December 2028.">
+     <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polyline points="0.8,64.7 1.2,64.7 1.7,64.7 2,64.7 2.6,64.7 2.9,64.7 3.5,64.7 3.8,64.7 4.3,64.7 4.7,64.7 5.2,64.7 5.4,64.7 5.6,64.7" fill="none" stroke="currentColor" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>
+     <span style="right:0;top:6px">100%</span><span style="right:0;top:calc(50% + 6px)">50%</span>
+     <em style="left:5.6%;top:64.7%"></em><span class="now" style="left:calc(5.6% + 16px);top:calc(64.7% - 9px)">35% today</span>
+    </div>
+    <div class="ends"><span>November 2026</span><span>December 2028</span></div>
+    <figcaption>Thirteen readings so far, all recalculated for a forecast that ends in December 2028. Most of it is still ahead.</figcaption>
+   </figure>
+   <a class="go" href="forecast.html">Check every score and source</a>
+  </div>
+ </div>
+
+ <div class="ask story">
+  <h2>Who is watching?</h2>
+  <div>
+   <p><a href="https://doi.org/10.3390/healthcare14142052">A July 2026 review of the research</a> found little direct evidence of AI being followed while patients are treated with it. There is not much detail on the intensity of their efforts, but these are some of the actors looking into this space.</p>
+   <ul class="watch">
+    <li><h3>US hospitals</h3>In 2024, <a href="https://www.healthit.gov/sites/default/files/2025-09/hospital-trends-use-evaluation-and-governance-predictive-ai-2023-2024.pdf">79% of those using predictive AI</a> said they evaluate or monitor it after launch. For all or most of their models, 58% did.</li>
+    <li><h3>Accreditors</h3>Since June 2026, the Joint Commission offers hospitals <a href="https://healthsystemcio.com/2026/06/01/joint-commission-ai-certification/">a certification that covers monitoring</a>. It is voluntary.</li>
+    <li><h3>The FDA</h3><a href="https://home.ecri.org/blogs/ecri-news/fda-awards-ecri-contract-to-monitor-real-world-performance-of-ai-enabled-medical-devices">A patient safety organization says</a> the FDA has hired it to track how AI devices perform in US hospitals.</li>
+    <li><h3>California</h3>From January 1, 2027, <a href="https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB503">a state law</a> will require healthcare providers to monitor some clinical AI for bias.</li>
+    <li><h3>England’s safety investigators</h3>They are studying AI that writes clinical notes and <a href="https://www.hssib.org.uk/patient-safety-investigations/the-use-of-ambient-voice-technology-in-hospitals/">want to hear from patients and staff</a>. The report is expected in summer 2027.</li>
+    <li><h3>US courts</h3>Two lawsuits in Texas allege that <a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/adding-ai-to-sinus-surgery-system-saw-malfunctions-rocket-from-eight-to-100-incidents-according-to-new-investigation-skull-puncturing-errors-are-the-stuff-of-nightmares">an AI-enhanced surgical system</a> contributed to injuries that ended in strokes. The companies deny it.</li>
+   </ul>
+  </div>
+ </div>
+</div></section>
+
+<section class="band why"><div class="wrap">
+ <div class="story">
+  <h2>Why I started this project</h2>
+  <div>
+   <p class="first">I made this page to turn a deep concern into something people can see and discuss.</p>
+   <p>I wanted a website and an active conversation, more than a static document or an opinion. This concern has come with me as I explore digital health and artificial intelligence in healthcare.</p>
+   <p>It also reflects an intuition: “artifacts” like this one will carry opinions and concerns like mine better, and will help me reach colleagues who want to explore this question and its consequences.</p>
+   <p>I am also sure that any major event in this field will be enormously influential in Latin America, where I work from: in how healthcare systems understand the risk of AI, in the regulatory processes that vendors go through, and in what hospitals themselves do. That, too, is one of my motivations.</p>
+   <p>Of course, it is also a way to go deeper into the modern tools for building software with AI, and to understand the assumptions and mechanics behind predictive methods and tools; that includes the ones used on popular prediction and online betting platforms, an emerging phenomenon of this decade. And it is an opportunity to put my own thinking, concerns, and intuitions on this topic to the test, and to open them to public improvement.</p>
+   <p>The content is open and publicly available on <a href="https://github.com/project-kelsey/kelsey">GitHub</a>, and that is the best place to discuss it. It is built on publicly available information; it does not use in any way closed data or privileged information that I have had, or may have, access to during the experiment.</p>
+   <p>Everything on this page is open to discussion and improvement. If that exchange changes the way I think about this problem or understand it, or if my approach is surpassed by tools that are better, more powerful, or built on better data, I may very well retire this page while leaving a public record of its latest iteration.</p>
+   <p>This effort resonates with what others have been thinking, writing, and doing for many years. In 2018, the radiologist Lauren Oakden-Rayner asked whether medicine was racing toward <a href="https://laurenoakdenrayner.com/2018/07/11/medical-ai-safety-we-have-a-problem/">an AI event on the scale of thalidomide</a>. In December 2026, Noubar Afeyan, co-founder of Moderna, turned to <a href="https://www.washingtonpost.com/opinions/2026/12/17/want-regulate-ai-look-history-medicine/">the history of medicine</a> for lessons on how to regulate AI.</p>
+   <p>The concept of <a href="https://doi.org/10.1001/jamanetworkopen.2021.4622">algorithmovigilance</a> has been particularly important in how I think about this. It asks for algorithms in healthcare what pharmacovigilance does for medicines: to keep watching them once they reach patients, and to understand and prevent the harm they may cause. Pharmacovigilance itself <a href="https://doi.org/10.1007/s11096-018-0657-1">became systematic after thalidomide</a>. And the United States was largely spared that tragedy, thanks in great part to one person who asked for proof.</p>
+  </div>
+ </div>
+</div></section>
+
+<section class="band"><div class="wrap kels">
+ <div>
+  <h2>Named for the person who asked for proof: a tribute</h2>
+  <p>In September 1960, Frances Oldham Kelsey, a Canadian-American pharmacologist and physician, had been at the FDA for about a month when she was given an application to sell a sleeping pill called thalidomide. It was already on sale in more than 20 countries. Four times, <a href="https://www.uchicagomedicine.org/forefront/biological-sciences-articles/courageous-physician-scientist-saved-the-us-from-a-birth-defects-catastrophe">she turned the application down</a> because the data were not enough.</p>
+  <p>In February 1961 she read a short letter in a medical journal. Leslie Florence, a family doctor in Scotland, had seen the same nerve trouble in four patients, all taking the pill. Kelsey asked the company why it had not told her. Then she asked for proof that the drug would not harm a fetus.</p>
+  <p>She did not know how thalidomide did its damage. Scientists did not find <a href="https://doi.org/10.1126/science.1177319">its main target in the body</a> until 2010, fifty years later. She asked for proof anyway.</p>
+  <p>About 8,000 infants worldwide were born with missing or malformed limbs after their mothers took the drug. Thanks to Kelsey’s persistence and reluctance to fold under pressure, the pill did not go on sale in the United States at the time. It had only been handed out in trials. The FDA found 17 cases, though <a href="https://www.hppr.org/npr-news/2026-09-26/the-u-s-has-more-thalidomide-survivors-than-the-government-admits">there were surely more</a>.</p>
+  <p>Kelsey’s effort spared countless children and their families. An FDA historian says the cases in the United States <a href="https://www.smithsonianmag.com/science-nature/woman-who-stood-between-america-and-epidemic-birth-defects-180963165/">“could have been thousands”</a> had the agency not insisted on evidence of safety. Her effort also helped lay the groundwork for the law of October 1962, when the country began to require proof that a drug works before it can be sold.</p>
+ </div>
+ <div>
+  <div class="her">
+   <figure>
+    <img src="img/frances-kelsey.jpg" width="307" height="418" alt="Portrait of Frances Oldham Kelsey, with short dark hair, a dark jacket and a white shirt.">
+    <figcaption>Frances Oldham Kelsey (1914–2015). Photo: National Library of Medicine, via <a href="https://commons.wikimedia.org/wiki/File:Frances_Oldham_Kelsey.png">Wikimedia Commons</a>.</figcaption>
+   </figure>
+   <blockquote><p>“The burden of proof that the drug is safe … lies with the applicant.”</p><footer>Frances Kelsey to the drug company, May 5, 1961</footer></blockquote>
+  </div>
+  <figure class="letter">
+   <div class="sheet">
+    <div class="head"><span>Dec. 31, 1960</span><span>Correspondence</span></div>
+    <strong>Is Thalidomide to Blame?</strong>
+    <p>Sir,—I feel that <mark>four cases which have occurred in my practice</mark> recently are worthy of mention, as they may correspond to the experience of other practitioners. […]</p>
+    <p>It would appear that these symptoms could possibly be a toxic effect of thalidomide. […]</p>
+    <div class="sig"><span>Turriff, Aberdeenshire.</span><span>A. Leslie Florence.</span></div>
+   </div>
+   <figcaption>The letter Kelsey read, shortened from <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2098660/">the British Medical Journal</a>.</figcaption>
+  </figure>
+  <figure class="photo">
+   <img src="img/kelsey-kennedy-1962.jpg" width="1240" height="930" alt="Frances Kelsey, wearing a medal around her neck, and President John F. Kennedy smile at each other behind two microphones.">
+   <figcaption>President Kennedy gives Kelsey the President’s Award for Distinguished Federal Civilian Service, August 7, 1962. Photo: <a href="https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101447160-img">National Library of Medicine</a>.</figcaption>
+  </figure>
+ </div>
+</div></section>
+
+<section class="band thanks"><div class="wrap">
+ <p>This page is a tribute to her, and to everyone working today to keep AI in healthcare from having its own “thalidomide moment”: the clinicians who speak up when something looks wrong, the researchers who keep testing, and the people who ask for proof.</p>
+</div></section>
+</main>
+
+<footer class="band end"><div class="wrap">
+ <p>Made by Camilo Erazo. I am actively looking for ways to contribute to this field.</p>
+ <p class="small">© 2026 Camilo Erazo. Text and scores: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Linked sources belong to their owners.</p>
+</div></footer>
+
+<script>
+{
+ for(const li of document.querySelectorAll('.cond li')){
+  const n=+li.dataset.n,d=document.createElement('div');
+  d.className='lvl';d.setAttribute('role','img');d.setAttribute('aria-label',`${n} of 4`);
+  d.innerHTML='<i class="on"></i>'.repeat(n)+'<i></i>'.repeat(4-n);
+  li.append(d);
+ }
+}
+</script>
+</body>
+</html>

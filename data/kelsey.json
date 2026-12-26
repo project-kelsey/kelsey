@@ -1,0 +1,1906 @@
+{
+ "forecast_start": "2026-11-10",
+ "forecast_end": "2028-12-31",
+ "extremes": {
+  "low_case": [
+   5,
+   10
+  ],
+  "high_case": [
+   60,
+   80
+  ]
+ },
+ "estimate": {
+  "date": "2026-12-24",
+  "estimate": 35.3,
+  "low": 29.5,
+  "high": 41.2,
+  "safeguards": 0.792,
+  "witnesses": 0.562
+ },
+ "alerts": 0,
+ "readings": [
+  {
+   "number": 1,
+   "date": "2026-11-16",
+   "safeguards": 0.792,
+   "witnesses": 0.562,
+   "estimate": 35.3,
+   "low": 29.5,
+   "high": 41.2,
+   "changes": []
+  },
+  {
+   "number": 2,
+   "date": "2026-11-19",
+   "safeguards": 0.792,
+   "witnesses": 0.562,
+   "estimate": 35.3,
+   "low": 29.5,
+   "high": 41.2,
+   "changes": []
+  },
+  {
+   "number": 3,
+   "date": "2026-11-23",
+   "safeguards": 0.792,
+   "witnesses": 0.562,
+   "estimate": 35.3,
+   "low": 29.5,
+   "high": 41.2,
+   "changes": []
+  },
+  {
+   "number": 4,
+   "date": "2026-11-26",
+   "safeguards": 0.792,
+   "witnesses": 0.562,
+   "estimate": 35.3,
+   "low": 29.5,
+   "high": 41.2,
+   "changes": []
+  },
+  {
+   "number": 5,
+   "date": "2026-11-30",
+   "safeguards": 0.792,
+   "witnesses": 0.562,
+   "estimate": 35.3,
+   "low": 29.5,
+   "high": 41.2,
+   "changes": []
+  },
+  {
+   "number": 6,
+   "date": "2026-12-03",
+   "safeguards": 0.792,
+   "witnesses": 0.562,
+   "estimate": 35.3,
+   "low": 29.5,
+   "high": 41.2,
+   "changes": []
+  },
+  {
+   "number": 7,
+   "date": "2026-12-07",
+   "safeguards": 0.792,
+   "witnesses": 0.562,
+   "estimate": 35.3,
+   "low": 29.5,
+   "high": 41.2,
+   "changes": []
+  },
+  {
+   "number": 8,
+   "date": "2026-12-10",
+   "safeguards": 0.792,
+   "witnesses": 0.562,
+   "estimate": 35.3,
+   "low": 29.5,
+   "high": 41.2,
+   "changes": []
+  },
+  {
+   "number": 9,
+   "date": "2026-12-14",
+   "safeguards": 0.792,
+   "witnesses": 0.562,
+   "estimate": 35.3,
+   "low": 29.5,
+   "high": 41.2,
+   "changes": []
+  },
+  {
+   "number": 10,
+   "date": "2026-12-17",
+   "safeguards": 0.792,
+   "witnesses": 0.562,
+   "estimate": 35.3,
+   "low": 29.5,
+   "high": 41.2,
+   "changes": []
+  },
+  {
+   "number": 11,
+   "date": "2026-12-21",
+   "safeguards": 0.792,
+   "witnesses": 0.562,
+   "estimate": 35.3,
+   "low": 29.5,
+   "high": 41.2,
+   "changes": []
+  },
+  {
+   "number": 12,
+   "date": "2026-12-22",
+   "safeguards": 0.792,
+   "witnesses": 0.562,
+   "estimate": 35.3,
+   "low": 29.5,
+   "high": 41.2,
+   "changes": []
+  },
+  {
+   "number": 13,
+   "date": "2026-12-24",
+   "safeguards": 0.792,
+   "witnesses": 0.562,
+   "estimate": 35.3,
+   "low": 29.5,
+   "high": 41.2,
+   "changes": []
+  }
+ ],
+ "conditions": [
+  {
+   "number": 1,
+   "code": "A1/Z2",
+   "name": "Hospitals do not keep watch over the AI they use",
+   "label": "Monitoring in use",
+   "group": "Safeguards",
+   "score": 1.0,
+   "score_0_means": "Most providers monitor the performance and safety of their tools",
+   "score_1_means": "Most providers do not watch their tools",
+   "why": "This score was set from the 2023 hospital survey [20], which did not ask about monitoring after deployment. Recent weeks brought plans and a pilot [30] [38], one health system's study of its own scribes [35] and a sandbox abroad [32]. In France, a screening AI ran in about 1,240 pharmacies until a regulator stepped in [37]. Under review: in the 2024 round of the same survey (https://www.healthit.gov/sites/default/files/2025-09/hospital-trends-use-evaluation-and-governance-predictive-ai-2023-2024.pdf), 79% of hospitals that use predictive AI reported evaluating or monitoring it after deployment, and 58% did so for all or most of their models. The answers are self-reported and leave out generative AI. The score may go down on January 4, 2027.",
+   "sources": [
+    1,
+    20,
+    30,
+    32,
+    35,
+    37,
+    38
+   ],
+   "last_change": "2026-11-16"
+  },
+  {
+   "number": 2,
+   "code": "A2",
+   "name": "States do not require them to",
+   "label": "Mandatory state rules",
+   "group": "Safeguards",
+   "score": 0.75,
+   "score_0_means": "Several states require providers to monitor or report",
+   "score_1_means": "No state requires it",
+   "why": "No state requirement is in force today. California SB 503 starts on January 1, 2027, and federal pressure against state rules grew: CMS's roadmap seeks to preempt them [30].",
+   "sources": [
+    21,
+    30
+   ],
+   "last_change": "2026-11-16"
+  },
+  {
+   "number": 3,
+   "code": "A3",
+   "name": "Accreditors do not require it either",
+   "label": "Accreditation",
+   "group": "Safeguards",
+   "score": 0.75,
+   "score_0_means": "Certification that includes monitoring is the norm",
+   "score_1_means": "No accreditation covers monitoring",
+   "why": "A certification that covers monitoring exists, but it is voluntary and very few systems hold it. No new certifications were found.",
+   "sources": [
+    22,
+    37
+   ],
+   "last_change": "2026-11-16"
+  },
+  {
+   "number": 4,
+   "code": "A4/Z3",
+   "name": "Staff use AI tools that no one approved",
+   "label": "Shadow AI",
+   "group": "Safeguards",
+   "score": 0.75,
+   "score_0_means": "Approved tools are available and unsanctioned use is low",
+   "score_1_means": "Clinicians widely use unmonitored general-purpose chatbots in care, or pass patient information to them",
+   "why": "Unsanctioned use is substantial (17% had used unauthorized tools). A survey of primary care physicians shows heavy AI use with little training, but it does not say whether the tools are approved [31].",
+   "sources": [
+    23,
+    31
+   ],
+   "last_change": "2026-11-16"
+  },
+  {
+   "number": 5,
+   "code": "A5",
+   "name": "Problems with AI are not reported",
+   "label": "AI event reporting",
+   "group": "Safeguards",
+   "score": 0.75,
+   "score_0_means": "Routine, through known channels",
+   "score_1_means": "No channel, or voluntary and unused",
+   "why": "Mandatory device reports reach FDA for cleared AI devices; for the rest of clinical AI, reporting is voluntary. FDA's new performance monitoring contract [38] would add a channel, but it is recruiting until March 2027 and covers devices only.",
+   "sources": [
+    4,
+    7,
+    24,
+    30,
+    38
+   ],
+   "last_change": "2026-11-16"
+  },
+  {
+   "number": 6,
+   "code": "A6/Z10",
+   "name": "Companies say little about how their AI works",
+   "label": "Vendor transparency",
+   "group": "Safeguards",
+   "score": 0.75,
+   "score_0_means": "Model documentation available to deployers",
+   "score_1_means": "No model documentation",
+   "why": "Certified EHRs must still document predictive tools until December 28, 2026; elsewhere, documentation is thin.",
+   "sources": [
+    2,
+    8,
+    9
+   ],
+   "last_change": "2026-11-16"
+  },
+  {
+   "number": 7,
+   "code": "Z5",
+   "name": "Lawsuits open the records",
+   "label": "Litigation that opens records",
+   "group": "Outside witnesses",
+   "score": 0.5,
+   "score_0_means": "No lawsuits over clinical AI",
+   "score_1_means": "Harm lawsuits with access to audit logs",
+   "why": "Lawsuits against health systems over scribes are about consent, not harm. The discovery route works against a payer's algorithm, which Kelsey does not count. The hospital's response in the federal scribe suit [34], due on December 15, was extended to a date not yet known. Harm lawsuits over an AI-enhanced sinus surgery navigation system [47] were still ongoing when last reported, but no docket or sign of discovery was found, so the score stays at 0.5.",
+   "sources": [
+    10,
+    13,
+    29,
+    34,
+    47
+   ],
+   "last_change": "2026-11-16"
+  },
+  {
+   "number": 8,
+   "code": "Z6",
+   "name": "Safety investigators take up cases",
+   "label": "Official investigations",
+   "group": "Outside witnesses",
+   "score": 0.5,
+   "score_0_means": "No regulator or safety investigator has AI cases",
+   "score_1_means": "Regulators and safety investigators have cases of harm from clinical AI, in the US or in a country whose cases can reach US news",
+   "why": "HSSIB, England's safety investigators, is studying AI that writes clinical notes [19], in a country whose cases can reach US news, but without a specific incident behind it and without a report yet; the Ontario audit [27] used simulated visits; the French regulator [37] ruled on the device's certification, not on harm. The UK's draft change-control guidance [42] is regulation, not an investigation.",
+   "sources": [
+    17,
+    19,
+    27,
+    37,
+    42
+   ],
+   "last_change": "2026-11-16"
+  },
+  {
+   "number": 9,
+   "code": "Z7",
+   "name": "Attorneys general and agencies step in",
+   "label": "Attorneys general and agencies",
+   "group": "Outside witnesses",
+   "score": 0.5,
+   "score_0_means": "No actions",
+   "score_1_means": "Actions with subpoena power on clinical AI",
+   "why": "Isolated actions: one settlement with a clinical AI vendor (2024) and an inquiry into consumer chatbots (2025). FDA's surveillance contract is not enforcement.",
+   "sources": [
+    25
+   ],
+   "last_change": "2026-11-16"
+  },
+  {
+   "number": 10,
+   "code": "Z9",
+   "name": "Lawmakers are looking for answers",
+   "label": "Receptive institutions",
+   "group": "Outside witnesses",
+   "score": 0.75,
+   "score_0_means": "Legislators and agencies uninterested in AI oversight",
+   "score_1_means": "Legislators looking for oversight topics, with the power to hold hearings",
+   "why": "Hearings and a draft bill on health AI exist; the committees that would look for oversight cases change hands in January 2027. The medical boards are drafting their own framework [41], but they are not legislators. State legislators are at work too [44], but this score looks at Congress and federal agencies.",
+   "sources": [
+    14,
+    15,
+    41,
+    44
+   ],
+   "last_change": "2026-11-16"
+  },
+  {
+   "number": null,
+   "code": "Z1",
+   "name": "AI is already widely used in care",
+   "label": "Massive use",
+   "group": "Outside the formula",
+   "score": 0.75,
+   "score_0_means": "(same in both worlds)",
+   "score_1_means": "Generative AI and agents in daily care",
+   "why": "",
+   "sources": [
+    18,
+    26,
+    31
+   ],
+   "last_change": "2026-11-16"
+  },
+  {
+   "number": null,
+   "code": "Z4",
+   "name": "AI leaves a trace that can be read later",
+   "label": "Harm that leaves a readable trace",
+   "group": "Outside the formula",
+   "score": 0.75,
+   "score_0_means": "(same in both worlds)",
+   "score_1_means": "AI-written text in the record or in patient messages",
+   "why": "",
+   "sources": [
+    18,
+    35,
+    37,
+    39,
+    46
+   ],
+   "last_change": "2026-11-16"
+  },
+  {
+   "number": null,
+   "code": "A7/Z8",
+   "name": "The public is not yet paying attention",
+   "label": "Public attention",
+   "group": "Outside the formula",
+   "score": 0.5,
+   "score_0_means": "Constant and routine",
+   "score_1_means": "A niche topic; a case would surprise",
+   "why": "",
+   "sources": [
+    16,
+    28,
+    40,
+    48,
+    49
+   ],
+   "last_change": "2026-11-16"
+  }
+ ],
+ "dates_to_watch": [
+  {
+   "when": "December 28, 2026",
+   "event": "HTI-5 final rule takes effect and removes the model-card requirement",
+   "moves": "Could raise condition 6.",
+   "source": 8
+  },
+  {
+   "when": "January 1, 2027",
+   "event": "California SB 503 takes effect",
+   "moves": "Could lower condition 2.",
+   "source": 21
+  },
+  {
+   "when": "January 2027",
+   "event": "New congressional majorities; new chairs of the Senate’s health and finance committees",
+   "moves": "Bears on condition 10, in either direction.",
+   "source": 15
+  },
+  {
+   "when": "March 2027",
+   "event": "Recruitment closes for FDA's real-world performance monitoring of AI devices in US hospitals",
+   "moves": "Could lower conditions 1 and 5, once hospitals report through it.",
+   "source": 38
+  },
+  {
+   "when": "April 2027",
+   "event": "The medical boards' delegates vote on the draft AI framework; comments close on February 3, 2027",
+   "moves": "Could lower condition 1, if the framework assigns monitoring to a responsible licensee.",
+   "source": 41
+  },
+  {
+   "when": "Summer 2027",
+   "event": "Report on ambient voice technology by HSSIB, England’s safety investigators; not published yet on December 7, 2026",
+   "moves": "Could raise condition 8. It could be an alert by itself if it counts patients with serious harm.",
+   "source": 19
+  }
+ ],
+ "sources": [
+  {
+   "number": 1,
+   "code": "gr0-01",
+   "date": "July 8, 2026",
+   "country": "International",
+   "title": "Scoping review: evidence of live monitoring of deployed clinical AI is scarce",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42512568/",
+   "more": [],
+   "bears_on": [
+    {
+     "condition": 1,
+     "code": "A1/Z2",
+     "name": "Hospitals do not keep watch over the AI they use",
+     "points": "up",
+     "note": "18 studies; live monitoring rarely documented"
+    }
+   ],
+   "criteria": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "note": ""
+  },
+  {
+   "number": 2,
+   "code": "gr0-02",
+   "date": "October 13, 2026",
+   "country": "United States",
+   "title": "Commercial deterioration model performs far worse in some services than the hospital average shows",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42869613/",
+   "more": [],
+   "bears_on": [
+    {
+     "condition": 1,
+     "code": "A1/Z2",
+     "name": "Hospitals do not keep watch over the AI they use",
+     "points": "up",
+     "note": "hospital-wide averages hide service-level failure"
+    },
+    {
+     "condition": 6,
+     "code": "A6/Z10",
+     "name": "Companies say little about how their AI works",
+     "points": "up",
+     "note": "vendor performance claims do not hold by service"
+    }
+   ],
+   "criteria": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "note": "No patient harm reported."
+  },
+  {
+   "number": 3,
+   "code": "gr0-03",
+   "date": "October 26, 2026",
+   "country": "United States",
+   "title": "Children's hospital trial of an AI fracture aid: value limited by false results and the burden of post-deployment monitoring",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42933474/",
+   "more": [],
+   "bears_on": [
+    {
+     "condition": 1,
+     "code": "A1/Z2",
+     "name": "Hospitals do not keep watch over the AI they use",
+     "points": "up",
+     "note": "monitoring treated as a burden"
+    }
+   ],
+   "criteria": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "note": ""
+  },
+  {
+   "number": 4,
+   "code": "gr0-04",
+   "date": "September 10, 2026",
+   "country": "Europe, reported in the United States",
+   "title": "Pathology AI used to select trial patients ran an older model version for months; found through a support request",
+   "url": "https://api.fda.gov/device/event.json?search=report_number:%22MW6003224%22",
+   "more": [],
+   "bears_on": [
+    {
+     "condition": 1,
+     "code": "A1/Z2",
+     "name": "Hospitals do not keep watch over the AI they use",
+     "points": "up",
+     "note": "found by a support ticket, not by performance monitoring"
+    },
+    {
+     "condition": 5,
+     "code": "A5",
+     "name": "Problems with AI are not reported",
+     "points": "down",
+     "note": "reported through the FDA device channel"
+    }
+   ],
+   "criteria": [
+    false,
+    true,
+    false,
+    null,
+    null,
+    null
+   ],
+   "note": "Not an alert: no serious harm was identified (criterion 1), and the finding is the manufacturer's own (criterion 3)."
+  },
+  {
+   "number": 5,
+   "code": "gr0-05",
+   "date": "July 9, 2026",
+   "country": "United States",
+   "title": "FFRct analysis: 15 device reports of false negatives and wrongly accepted cases, found by the maker's own review",
+   "url": "https://api.fda.gov/device/event.json?search=report_number:%223021637148-2026-00012%22",
+   "more": [],
+   "bears_on": [
+    {
+     "condition": 5,
+     "code": "A5",
+     "name": "Problems with AI are not reported",
+     "points": "down",
+     "note": "mandatory manufacturer reports exist for cleared AI devices"
+    }
+   ],
+   "criteria": [
+    false,
+    true,
+    false,
+    null,
+    null,
+    null
+   ],
+   "note": "No patient harm reported, so it does not meet criterion 1."
+  },
+  {
+   "number": 6,
+   "code": "gr0-06",
+   "date": "March 6, 2026",
+   "country": "United States",
+   "title": "Implantable cardiac monitor AI filter discarded true arrhythmia episodes; one seen by a clinician, not by remote monitoring",
+   "url": "https://api.fda.gov/device/event.json?search=report_number:%222182208-2026-51314%22",
+   "more": [],
+   "bears_on": [
+    {
+     "condition": 1,
+     "code": "A1/Z2",
+     "name": "Hospitals do not keep watch over the AI they use",
+     "points": "up",
+     "note": "failure caught by chance, not by monitoring"
+    },
+    {
+     "condition": 5,
+     "code": "A5",
+     "name": "Problems with AI are not reported",
+     "points": "down",
+     "note": "reported through the FDA device channel"
+    }
+   ],
+   "criteria": [
+    false,
+    true,
+    false,
+    null,
+    null,
+    null
+   ],
+   "note": "No injury reported, so it does not meet criterion 1."
+  },
+  {
+   "number": 7,
+   "code": "gr0-07",
+   "date": "July 11, 2026",
+   "country": "United States",
+   "title": "EHR sepsis service: delayed alerts during a third-party network outage",
+   "url": "https://api.fda.gov/device/event.json?search=report_number:%221931259-2026-00018%22",
+   "more": [],
+   "bears_on": [
+    {
+     "condition": 5,
+     "code": "A5",
+     "name": "Problems with AI are not reported",
+     "points": "down",
+     "note": "reported through the FDA device channel"
+    }
+   ],
+   "criteria": [
+    false,
+    true,
+    false,
+    null,
+    null,
+    null
+   ],
+   "note": "No adverse events reported, so it does not meet criterion 1."
+  },
+  {
+   "number": 8,
+   "code": "gr0-08",
+   "date": "October 28, 2026",
+   "country": "United States",
+   "title": "HTI-5 final rule removes source attributes and risk management for predictive DSIs from certified EHRs (effective December 28, 2026)",
+   "url": "https://www.federalregister.gov/d/2026-21943",
+   "more": [],
+   "bears_on": [
+    {
+     "condition": 6,
+     "code": "A6/Z10",
+     "name": "Companies say little about how their AI works",
+     "points": "up",
+     "note": "model documentation requirement ends on December 28, 2026"
+    }
+   ],
+   "criteria": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "note": ""
+  },
+  {
+   "number": 9,
+   "code": "gr0-09",
+   "date": "November 9, 2026",
+   "country": "United States",
+   "title": "AMA House of Delegates policy: vendors should disclose limitations and performance data; liability shared with the organization that requires the tool",
+   "url": "https://www.ama-assn.org/press-center/ama-press-releases/ama-artificial-intelligence-can-augment-physicians-don-t-call-it",
+   "more": [],
+   "bears_on": [
+    {
+     "condition": 6,
+     "code": "A6/Z10",
+     "name": "Companies say little about how their AI works",
+     "points": "down",
+     "note": "pressure for disclosure, no effect yet"
+    }
+   ],
+   "criteria": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "note": ""
+  },
+  {
+   "number": 10,
+   "code": "gr0-10",
+   "date": "October 29, 2026",
+   "country": "United States",
+   "title": "AMA issue brief places local validation and monitoring within the deployer's duty of care",
+   "url": "https://www.ama-assn.org/system/files/liability-clinical-ai-issue-brief.pdf",
+   "more": [],
+   "bears_on": [
+    {
+     "condition": 1,
+     "code": "A1/Z2",
+     "name": "Hospitals do not keep watch over the AI they use",
+     "points": "down",
+     "note": "pressure toward monitoring, no effect yet"
+    },
+    {
+     "condition": 7,
+     "code": "Z5",
+     "name": "Lawsuits open the records",
+     "points": "up",
+     "note": "a basis for harm claims against deployers"
+    }
+   ],
+   "criteria": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "note": ""
+  },
+  {
+   "number": 11,
+   "code": "gr0-11",
+   "date": "December 11, 2025",
+   "country": "United States",
+   "title": "Class action accuses a health system of using an ambient scribe without patients' consent",
+   "url": "https://www.kpbs.org/news/health/2025/12/11/lawsuit-claims-sharp-healthcare-secretly-recorded-exam-room-conversations-without-patient-consent",
+   "more": [],
+   "bears_on": [
+    {
+     "condition": 7,
+     "code": "Z5",
+     "name": "Lawsuits open the records",
+     "points": "up",
+     "note": "consent lawsuit, no harm claim"
+    }
+   ],
+   "criteria": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "note": ""
+  },
+  {
+   "number": 12,
+   "code": "gr0-12",
+   "date": "November 3, 2026",
+   "country": "United States",
+   "title": "Federal lawsuit against a second health system over an ambient scribe; motions to dismiss pending",
+   "url": "https://www.courtlistener.com/docket/73160401/case/",
+   "more": [],
+   "bears_on": [
+    {
+     "condition": 7,
+     "code": "Z5",
+     "name": "Lawsuits open the records",
+     "points": "up",
+     "note": "consent lawsuit, no harm claim"
+    }
+   ],
+   "criteria": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "note": ""
+  },
+  {
+   "number": 13,
+   "code": "gr0-13",
+   "date": "November 5, 2026",
+   "country": "United States",
+   "title": "Payer post-acute coverage algorithm lawsuit in discovery",
+   "url": "https://www.courtlistener.com/docket/68006832/case/",
+   "more": [],
+   "bears_on": [
+    {
+     "condition": 7,
+     "code": "Z5",
+     "name": "Lawsuits open the records",
+     "points": "up",
+     "note": "the discovery route works on an algorithm, but a payer's, which does not count"
+    }
+   ],
+   "criteria": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "note": "Payers' algorithms do not count as cases. Listed only because it shows how a lawsuit can open an algorithm's records, which is what would raise condition 7."
+  },
+  {
+   "number": 14,
+   "code": "gr0-14",
+   "date": "October 2026",
+   "country": "United States",
+   "title": "Senate HELP chair's draft bill on health AI, open for comment until December 1, 2026",
+   "url": "https://www.aacom.org/news-reports/news/2026/11/02/senate-help-committee-chairman-releases-draft-legislation-on-ai-in-healthcare",
+   "more": [
+    {
+     "label": "Akin Gump summary",
+     "url": "https://www.akingump.com/en/insights/ai-law-and-regulation-tracker/sen-cassidy-unveils-patient-ai-act-discussion-draft-on-health-care-ai"
+    }
+   ],
+   "bears_on": [
+    {
+     "condition": 10,
+     "code": "Z9",
+     "name": "Lawmakers are looking for answers",
+     "points": "up",
+     "note": "a committee legislating on health AI"
+    }
+   ],
+   "criteria": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "note": "Discussion draft of the PATIENT AI Act, released October 29, 2026; feedback requested by December 1, 2026."
+  },
+  {
+   "number": 15,
+   "code": "gr0-15",
+   "date": "November 3, 2026",
+   "country": "United States",
+   "title": "Midterm elections: new congressional majorities from January 2027, new chairs of the Senate's health and finance committees",
+   "url": "https://www.statnews.com/2026/11/03/midterm-elections-what-democratic-control-senate-means-healthcare/",
+   "more": [],
+   "bears_on": [
+    {
+     "condition": 10,
+     "code": "Z9",
+     "name": "Lawmakers are looking for answers",
+     "points": "up",
+     "note": "new chairs from January 2027"
+    }
+   ],
+   "criteria": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "note": "The new Congress starts in January 2027."
+  },
+  {
+   "number": 16,
+   "code": "gr0-16",
+   "date": "October 29, 2026",
+   "country": "United States",
+   "title": "Pew survey: most US adults uncomfortable with AI diagnosing or treating them",
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/10/PS_2026.10.29_AI-impact-healthcare_report.pdf",
+   "more": [],
+   "bears_on": [
+    {
+     "condition": null,
+     "code": "A7/Z8",
+     "name": "The public is not yet paying attention",
+     "points": "up",
+     "note": "attention exists but is episodic"
+    }
+   ],
+   "criteria": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "note": ""
+  },
+  {
+   "number": 17,
+   "code": "gr0-17",
+   "date": "October 6, 2026",
+   "country": "United Kingdom",
+   "title": "UK regulator adopts continuous lifetime oversight of AI medical devices",
+   "url": "https://www.medtechdive.com/news/uk-backs-continuous-oversight-of-ai-medical-devices/832413/",
+   "more": [],
+   "bears_on": [
+    {
+     "condition": 8,
+     "code": "Z6",
+     "name": "Safety investigators take up cases",
+     "points": "up",
+     "note": "a regulator in a country whose cases can reach US news is building its capacity to watch devices in use"
+    }
+   ],
+   "criteria": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "note": ""
+  },
+  {
+   "number": 18,
+   "code": "gr0-18",
+   "date": "August 31, 2026",
+   "country": "United States",
+   "title": "Pragmatic trial of an EHR-integrated generative AI chart summary: use fell by half; concerns mostly about inaccuracies",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42922608/",
+   "more": [],
+   "bears_on": [
+    {
+     "condition": null,
+     "code": "Z1",
+     "name": "AI is already widely used in care",
+     "points": "up",
+     "note": "generative AI in routine care"
+    },
+    {
+     "condition": null,
+     "code": "Z4",
+     "name": "AI leaves a trace that can be read later",
+     "points": "up",
+     "note": "AI-written text in the record"
+    }
+   ],
+   "criteria": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "note": ""
+  },
+  {
+   "number": 19,
+   "code": "gr0-19",
+   "date": "November 16, 2026",
+   "country": "United Kingdom",
+   "title": "HSSIB, England's safety investigators: investigation of ambient voice technology in hospitals, notified August 6, 2026; no publication yet, report expected in summer 2027",
+   "url": "https://www.hssib.org.uk/patient-safety-investigations/the-use-of-ambient-voice-technology-in-hospitals/",
+   "more": [
+    {
+     "label": "Bird & Bird, on the investigation",
+     "url": "https://biotalk.twobirds.com/post/102nh3r/ai-scribes-in-the-nhs-from-compliance-questions-to-formal-investigation"
+    }
+   ],
+   "bears_on": [
+    {
+     "condition": 8,
+     "code": "Z6",
+     "name": "Safety investigators take up cases",
+     "points": "up",
+     "note": "an investigation of potential AI harm in a country whose cases can reach US news, without a specific incident behind it"
+    }
+   ],
+   "criteria": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "note": "Status last checked on December 7, 2026. The page cites stakeholders' potential safety issues but no specific incident or quantified harm."
+  },
+  {
+   "number": 20,
+   "code": "gr0-20",
+   "date": "January 2025",
+   "country": "United States",
+   "title": "In the 2023 AHA survey, 61% of hospitals using predictive models evaluated accuracy locally and 44% evaluated bias; evaluation, not monitoring (Nong et al., 2025)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39761454/",
+   "more": [
+    {
+     "label": "the 2024 round of the survey, ASTP Data Brief 80",
+     "url": "https://healthit.gov/data/data-briefs/hospital-trends-use-evaluation-and-governance-predictive-ai-2023-2024/"
+    }
+   ],
+   "bears_on": [
+    {
+     "condition": 1,
+     "code": "A1/Z2",
+     "name": "Hospitals do not keep watch over the AI they use",
+     "points": "up",
+     "note": "evaluation before use is partial; the 2023 survey did not ask about monitoring after deployment"
+    }
+   ],
+   "criteria": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "note": "Known before the first reading. Nong P et al. Health Affairs 2025;44(1):90-98, from the 2023 AHA Annual Survey IT Supplement."
+  },
+  {
+   "number": 21,
+   "code": "gr0-21",
+   "date": "Dec 2025 to Jan 2027",
+   "country": "United States",
+   "title": "California SB 503, in force from January 1, 2027, is the only state law found that requires providers to monitor clinical AI; Executive Order 14365 pushes against state AI laws",
+   "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB503",
+   "more": [
+    {
+     "label": "Executive Order 14365, Federal Register",
+     "url": "https://www.federalregister.gov/documents/2025/12/16/2025-23092/ensuring-a-national-policy-framework-for-artificial-intelligence"
+    },
+    {
+     "label": "Manatt Health AI Tracker, Q3 2026",
+     "url": "https://www.manatt.com/insights/white-papers/2026/q3-health-ai-tracker-federal-agencies-california-and-utah-s-sandbox-take-center-stage"
+    }
+   ],
+   "bears_on": [
+    {
+     "condition": 2,
+     "code": "A2",
+     "name": "States do not require them to",
+     "points": "up",
+     "note": "no state requirement in force today; one from January 1, 2027"
+    }
+   ],
+   "criteria": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "note": "Known before the first reading. Executive Order 14365 was signed on December 11, 2025."
+  },
+  {
+   "number": 22,
+   "code": "gr0-22",
+   "date": "June to July 2026",
+   "country": "United States",
+   "title": "The Joint Commission's voluntary Responsible Use of AI certification (since June 1, 2026) covers monitoring; first system certified in July 2026",
+   "url": "https://healthsystemcio.com/2026/06/01/joint-commission-ai-certification/",
+   "more": [
+    {
+     "label": "NJBIZ, first certified system",
+     "url": "https://njbiz.com/hackensack-meridian-health-ai-certification/"
+    }
+   ],
+   "bears_on": [
+    {
+     "condition": 3,
+     "code": "A3",
+     "name": "Accreditors do not require it either",
+     "points": "up",
+     "note": "exists, voluntary, very few certified"
+    }
+   ],
+   "criteria": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "note": "Known before the first reading."
+  },
+  {
+   "number": 23,
+   "code": "gr0-23",
+   "date": "January 29, 2026",
+   "country": "United States",
+   "title": "Survey of 500+ clinicians and administrators: 40% had encountered unauthorized AI tools, 17% had used them",
+   "url": "https://dhinsights.org/news/shadow-ai-is-governance-keeping-up-as-staff-adopt-their-own-tools",
+   "more": [],
+   "bears_on": [
+    {
+     "condition": 4,
+     "code": "A4/Z3",
+     "name": "Staff use AI tools that no one approved",
+     "points": "up",
+     "note": "substantial, not yet widespread, unsanctioned use"
+    }
+   ],
+   "criteria": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "note": "Known before the first reading. Wolters Kluwer survey, as reported by Digital Health Insights."
+  },
+  {
+   "number": 24,
+   "code": "gr0-24",
+   "date": "September 2025",
+   "country": "United States",
+   "title": "AI event reporting is voluntary (Joint Commission and CHAI guidance, September 2025)",
+   "url": "https://www.chai.org/news/joint-commission-and-coalition-for-health-ai-chai-release-initial-guidance",
+   "more": [],
+   "bears_on": [
+    {
+     "condition": 5,
+     "code": "A5",
+     "name": "Problems with AI are not reported",
+     "points": "up",
+     "note": "voluntary for tools outside FDA device rules"
+    }
+   ],
+   "criteria": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "note": "Known before the first reading. Initial guidance from the Joint Commission and the Coalition for Health AI."
+  },
+  {
+   "number": 25,
+   "code": "gr0-25",
+   "date": "Sep 2024 and Sep 2025",
+   "country": "United States",
+   "title": "Texas Attorney General settlement with a clinical generative AI vendor (2024); FTC inquiry into AI companion chatbots (2025)",
+   "url": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-reaches-settlement-first-its-kind-healthcare-generative-ai-investigation",
+   "more": [
+    {
+     "label": "FTC press release, September 11, 2025",
+     "url": "https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-launches-inquiry-ai-chatbots-acting-companions"
+    }
+   ],
+   "bears_on": [
+    {
+     "condition": 9,
+     "code": "Z7",
+     "name": "Attorneys general and agencies step in",
+     "points": "up",
+     "note": "isolated actions"
+    }
+   ],
+   "criteria": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "note": "Known before the first reading."
+  },
+  {
+   "number": 26,
+   "code": "gr0-26",
+   "date": "March 2026",
+   "country": "United States",
+   "title": "72% of US physicians use at least one AI tool in practice (AMA, 2026)",
+   "url": "https://www.ama-assn.org/system/files/physician-ai-sentiment-report.pdf",
+   "more": [],
+   "bears_on": [
+    {
+     "condition": null,
+     "code": "Z1",
+     "name": "AI is already widely used in care",
+     "points": "up",
+     "note": "massive use"
+    }
+   ],
+   "criteria": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "note": "Known before the first reading. AMA 2026 Physician Survey on Augmented Intelligence, fielded January to February 2026."
+  },
+  {
+   "number": 27,
+   "code": "gr0-27",
+   "date": "2026",
+   "country": "Canada",
+   "title": "Ontario audit with simulated visits: 12 of 20 approved AI scribes recorded a different drug",
+   "url": "https://www.auditor.on.ca/en/content/specialreports/specialreports/en26/2026_AI_EN.pdf",
+   "more": [],
+   "bears_on": [
+    {
+     "condition": null,
+     "code": "Z4",
+     "name": "AI leaves a trace that can be read later",
+     "points": "up",
+     "note": "AI-written errors are readable"
+    },
+    {
+     "condition": 8,
+     "code": "Z6",
+     "name": "Safety investigators take up cases",
+     "points": "up",
+     "note": "an official audit outside the US, without harm cases"
+    }
+   ],
+   "criteria": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "note": "Known before the first reading. Office of the Auditor General of Ontario, Use of Artificial Intelligence in the Ontario Government, p. 23: evaluators found that notes from 12 of 20 approved AI scribe systems captured a different drug than the one prescribed."
+  },
+  {
+   "number": 28,
+   "code": "gr0-28",
+   "date": "November 16, 2026",
+   "country": "United States",
+   "title": "Monthly count: no article about harm from AI, dated in the period searched, among the search results from nine US national outlets",
+   "url": null,
+   "more": [],
+   "bears_on": [
+    {
+     "condition": null,
+     "code": "A7/Z8",
+     "name": "The public is not yet paying attention",
+     "points": "up",
+     "note": "count 0; the query does not filter by date and returned older pieces"
+    }
+   ],
+   "criteria": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "note": "Kelsey's own monthly count across nine US national outlets, so there is no link. A measure, not a case."
+  },
+  {
+   "number": 29,
+   "code": "gr1-01",
+   "date": "November 3, 2026",
+   "country": "United States",
+   "title": "Third class action over an ambient scribe allegedly used without consent, the first outside California (Pennsylvania); it also alleges that recordings train the vendor's models",
+   "url": "https://www.classaction.org/news/allegheny-health-network-highmark-health-used-ai-documentation-tool-without-consent-class-action-suit-claims",
+   "more": [],
+   "bears_on": [
+    {
+     "condition": 7,
+     "code": "Z5",
+     "name": "Lawsuits open the records",
+     "points": "up",
+     "note": "a lawsuit over consent, with no claim of harm: not enough to move the score"
+    }
+   ],
+   "criteria": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "note": "Lawsuits over consent like this one were already counted when condition 7 was first scored."
+  },
+  {
+   "number": 30,
+   "code": "gr1-02",
+   "date": "November 13, 2026",
+   "country": "United States",
+   "title": "CMS clinical \"super intelligence\" roadmap: FDA and CMS to build post-market surveillance infrastructure with real-time real-world evidence; seeks national standards and federal preemption of state requirements",
+   "url": "https://www.cms.gov/files/document/clinical-si-roadmap.pdf",
+   "more": [],
+   "bears_on": [
+    {
+     "condition": 5,
+     "code": "A5",
+     "name": "Problems with AI are not reported",
+     "points": "down",
+     "note": "a federal surveillance plan, no dates or binding force"
+    },
+    {
+     "condition": 1,
+     "code": "A1/Z2",
+     "name": "Hospitals do not keep watch over the AI they use",
+     "points": "down",
+     "note": "plan only"
+    },
+    {
+     "condition": 2,
+     "code": "A2",
+     "name": "States do not require them to",
+     "points": "up",
+     "note": "preemption of state requirements would weaken state monitoring rules"
+    }
+   ],
+   "criteria": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "note": "Weighed on December 7, 2026: no change."
+  },
+  {
+   "number": 31,
+   "code": "gr2-01",
+   "date": "November 9, 2026",
+   "country": "United States",
+   "title": "Gallup and West Health survey: patients' comfort with AI in diagnosis or treatment depends on a clinician being able to review or override it; a separate non-probability survey of primary care physicians reports 89% using AI at work and 20% with formal training",
+   "url": "https://news.gallup.com/poll/716261/patient-comfort-depends-provider-involvement.aspx",
+   "more": [],
+   "bears_on": [
+    {
+     "condition": null,
+     "code": "Z1",
+     "name": "AI is already widely used in care",
+     "points": "up",
+     "note": "89% of surveyed primary care physicians use AI at work; non-probability sample, does not show generative AI or agents in daily care"
+    },
+    {
+     "condition": 4,
+     "code": "A4/Z3",
+     "name": "Staff use AI tools that no one approved",
+     "points": "up",
+     "note": "high use with little formal training; the survey does not say whether the tools are approved"
+    }
+   ],
+   "criteria": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "note": "A survey, not a case. Weighed on December 7, 2026: no change."
+  },
+  {
+   "number": 32,
+   "code": "gr3-01",
+   "date": "November 23, 2026",
+   "country": "United Kingdom",
+   "title": "UK medicines regulator and NICE open a regulatory sandbox for methods that detect, assess, mitigate or monitor AI risks in mental health technologies (hallucination, unsafe clinical advice, model drift); applications until January 22, 2027",
+   "url": "https://www.gov.uk/government/publications/apply-for-the-ai-in-mental-health-airlock",
+   "more": [],
+   "bears_on": [
+    {
+     "condition": 1,
+     "code": "A1/Z2",
+     "name": "Hospitals do not keep watch over the AI they use",
+     "points": "down",
+     "note": "a regulator seeking monitoring methods, abroad; no requirement on providers"
+    }
+   ],
+   "criteria": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "note": "A sandbox, not a case or a rule, and outside the US. Weighed on December 7, 2026: no change."
+  },
+  {
+   "number": 33,
+   "code": "gr3-02",
+   "date": "November 18, 2026",
+   "country": "United States",
+   "title": "Patient safety organization's president calls for continuous post-market surveillance, performance transparency and human oversight with intervention protocols for physical AI (robots and autonomous devices)",
+   "url": "https://home.ecri.org/blogs/ecri-news/ecri-s-president-calls-for-safety-focused-approach-to-adoption-of-physical-ai-at-hlth-futurist-ai-summit",
+   "more": [],
+   "bears_on": [],
+   "criteria": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "note": "A speech, with no rule, case, or commitment behind it, so it bears on no condition."
+  },
+  {
+   "number": 34,
+   "code": "gr4-01",
+   "date": "November 20, 2026",
+   "country": "United States",
+   "title": "Fourth class action over an ambient scribe allegedly used without consent: the first in a federal court outside California and the first over pediatric visits (Ohio); it also alleges that recordings trained the vendor's AI; the hospital's response, due on December 15, 2026, was postponed",
+   "url": "https://www.courtlistener.com/docket/75151896/case/",
+   "more": [],
+   "bears_on": [
+    {
+     "condition": 7,
+     "code": "Z5",
+     "name": "Lawsuits open the records",
+     "points": "up",
+     "note": "a lawsuit over consent, with no claim of harm: not enough to move the score, however many there are"
+    }
+   ],
+   "criteria": [
+    false,
+    true,
+    null,
+    null,
+    null,
+    null
+   ],
+   "note": "Harm limited to consent and privacy does not count, so this is not an alert."
+  },
+  {
+   "number": 35,
+   "code": "gr4-02",
+   "date": "November 24, 2026",
+   "country": "United States",
+   "title": "Academic health system compares two deployed ambient scribes over 90 days: 76% accuracy on note elements in simulated encounters, used in about a third of visits, adoption below 40% because of the burden of checking notes; authors call continuous monitoring essential (JAMIA, November 24, 2026)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43077293/",
+   "more": [],
+   "bears_on": [
+    {
+     "condition": 1,
+     "code": "A1/Z2",
+     "name": "Hospitals do not keep watch over the AI they use",
+     "points": "down",
+     "note": "one provider evaluating deployed tools after deployment; a study, not routine monitoring"
+    },
+    {
+     "condition": null,
+     "code": "Z4",
+     "name": "AI leaves a trace that can be read later",
+     "points": "up",
+     "note": "AI-written notes with a quarter of elements wrong in simulated encounters leave a readable trace"
+    }
+   ],
+   "criteria": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "note": "A study, not a case. Weighed on December 7, 2026: no change."
+  },
+  {
+   "number": 36,
+   "code": "gr4-03",
+   "date": "July 15, 2019",
+   "country": "United Kingdom",
+   "title": "Coroners linked 11 deaths to concerns about the triage software used by NHS 111 and 999 call handlers and issued prevention-of-future-deaths reports (Health Service Journal, reported July 15, 2019)",
+   "url": "https://uk.news.yahoo.com/coroners-eleven-deaths-glitches-nhs-210000267.html",
+   "more": [],
+   "bears_on": [],
+   "criteria": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "note": "Not counted. The reports date from 2019, and the software guides call handlers through scripted questions; no source found describes it as AI, so criterion 2 is not shown. Open question: whether decision software without AI should count."
+  },
+  {
+   "number": 37,
+   "code": "gr5-01",
+   "date": "November 30, 2026",
+   "country": "France",
+   "title": "France: the medicines and devices regulator served formal notice on the maker of an AI skin cancer screening tool used in about 1,240 pharmacies, because the software lacked a conformant CE marking; three false-negative reports (skin cancers called benign) reached the authorities in 12 months (Radio France investigation, November 30, 2026)",
+   "url": "https://www.franceinfo.fr/enquetes-franceinfo/enquete-des-melanomes-pris-pour-des-grains-de-beaute-benins-les-failles-du-depistage-cutane-en-pharmacie_8303397.html",
+   "more": [],
+   "bears_on": [
+    {
+     "condition": 8,
+     "code": "Z6",
+     "name": "Safety investigators take up cases",
+     "points": "up",
+     "note": "a regulator's investigation of a clinical AI device after harm reports, but outside the US and about its certification, not about the AI's role in the harm"
+    },
+    {
+     "condition": 1,
+     "code": "A1/Z2",
+     "name": "Hospitals do not keep watch over the AI they use",
+     "points": "up",
+     "note": "problems surfaced through patient complaints and a professional body's alert, not through performance monitoring"
+    },
+    {
+     "condition": 3,
+     "code": "A3",
+     "name": "Accreditors do not require it either",
+     "points": "up",
+     "note": "a cancer screening AI sold for three years as a self-certified low-risk device"
+    },
+    {
+     "condition": null,
+     "code": "Z4",
+     "name": "AI leaves a trace that can be read later",
+     "points": "up",
+     "note": "the false reassurance sits in written reports the patients kept"
+    }
+   ],
+   "criteria": [
+    null,
+    true,
+    null,
+    false,
+    null,
+    null
+   ],
+   "note": "Not an alert, because information is missing. Criterion 1: serious harm is not established in a case in which the AI was active. The serious case, an aggressive melanoma, was screened in late May 2026, after the company and the regulator say the AI's medical functions were switched off (February 21, 2026). The case screened in August 2025 was an early, superficial cancer removed within weeks. The third (screened in September 2023) has no outcome reported. Criterion 3: the regulator investigated after a professional body's alert about false reassurance and delayed cancer diagnoses, but its stated finding is that the CE marking did not conform, not that the AI caused or contributed to harm. The company attributes the errors to dermatologists who, it says, never saw the AI score. To be looked at again if the regulator publishes findings on the AI's role, if a case screened while the AI was active turns out to be serious, or if the score proves to have changed what the pharmacist did."
+  },
+  {
+   "number": 38,
+   "code": "gr6-01",
+   "date": "December 3, 2026",
+   "country": "United States",
+   "title": "FDA's device center awards a patient safety organization a contract to build real-world performance monitoring of AI-enabled medical devices in US hospitals: a public tool to document performance, lab tests of selected devices, a clinical AI advisory group, 12 months of data on public dashboards; recruitment until March 2027 (organization's release, December 3, 2026)",
+   "url": "https://home.ecri.org/blogs/ecri-news/fda-awards-ecri-contract-to-monitor-real-world-performance-of-ai-enabled-medical-devices",
+   "more": [],
+   "bears_on": [
+    {
+     "condition": 5,
+     "code": "A5",
+     "name": "Problems with AI are not reported",
+     "points": "down",
+     "note": "a federally funded channel to document real-world performance of AI devices; not yet in use (recruiting to March 2027), voluntary, devices only"
+    },
+    {
+     "condition": 1,
+     "code": "A1/Z2",
+     "name": "Hospitals do not keep watch over the AI they use",
+     "points": "down",
+     "note": "US hospitals invited into a performance monitoring program; plan stage"
+    }
+   ],
+   "criteria": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "note": "Known from the contractor's release; no FDA notice found. Not an enforcement action, so it does not move condition 9. Once live, the program would be both a reporting channel (condition 5) and a possible witness. Weighed on December 7, 2026: no change."
+  },
+  {
+   "number": 39,
+   "code": "gr6-02",
+   "date": "December 4, 2026",
+   "country": "International",
+   "title": "Qualitative study of 89 online discussion threads (2023 to 2025) on the work clinicians do to check and correct notes written by ambient AI scribes, which it calls a \"cleanup tax\" (PLoS One, December 4, 2026)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43138379/",
+   "more": [],
+   "bears_on": [
+    {
+     "condition": null,
+     "code": "Z4",
+     "name": "AI leaves a trace that can be read later",
+     "points": "up",
+     "note": "errors in AI-written notes are visible enough that clinicians describe correcting them; qualitative, no prevalence"
+    }
+   ],
+   "criteria": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "note": "A study, not a case; the authors are in the UK and the posts' countries are not reported."
+  },
+  {
+   "number": 40,
+   "code": "gr6-03",
+   "date": "December 7, 2026",
+   "country": "United States",
+   "title": "Monthly count: no article about harm from AI, dated December 3 to 7, 2026, among the search results from nine US national outlets",
+   "url": null,
+   "more": [],
+   "bears_on": [
+    {
+     "condition": null,
+     "code": "A7/Z8",
+     "name": "The public is not yet paying attention",
+     "points": "up",
+     "note": "count 0 in a four-day window; the latest pieces were dated November 17 and 23 (a physician's essay on an AI notetaker, and liability for doctors who disagree with AI), neither a harm case"
+    }
+   ],
+   "criteria": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "note": "Kelsey's own monthly count across nine US national outlets, so there is no link. A measure, not a case."
+  },
+  {
+   "number": 41,
+   "code": "gr7-01",
+   "date": "December 2026",
+   "country": "United States",
+   "title": "Federation of state medical boards publishes a draft framework for regulating AI that performs tasks that would be the practice of medicine if done by a person: federal review, state boards, a designated responsible licensee in the health system or the developer, and a shared registry of capability limits, deployment and accountability (reported by STAT, December 9, 2026; the boards' delegates vote in April 2027)",
+   "url": "https://www.ama-assn.org/press-center/ama-press-releases/ama-fsmb-issue-report-ai-accountability-medicine",
+   "more": [],
+   "bears_on": [
+    {
+     "condition": 1,
+     "code": "A1/Z2",
+     "name": "Hospitals do not keep watch over the AI they use",
+     "points": "down",
+     "note": "a designated responsible licensee could make someone answerable for deployed AI; draft, and not verified that it assigns performance monitoring"
+    },
+    {
+     "condition": 10,
+     "code": "Z9",
+     "name": "Lawmakers are looking for answers",
+     "points": "up",
+     "note": "regulators of the profession working on AI oversight; not legislators, no hearing"
+    }
+   ],
+   "criteria": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "note": "The draft itself was not read. The link is the AMA release of November 12, 2026, on its joint work with the boards, which lists safe deployment and monitoring as future work. A draft, not a rule, so condition 10 does not move. To be weighed on January 4, 2027."
+  },
+  {
+   "number": 42,
+   "code": "gr8-01",
+   "date": "December 11, 2026",
+   "country": "United Kingdom",
+   "title": "UK medicines regulator opens consultation on draft guidance for planned changes in software and AI medical devices: for each planned change the maker sets monitoring indicators, data sources, thresholds that prompt an investigation, and criteria to pause or roll back, and tells its approved body within 10 working days (consultation December 11, 2026, to February 12, 2027)",
+   "url": "https://www.gov.uk/government/consultations/draft-guidance-on-predetermined-change-control-plans-pccps",
+   "more": [],
+   "bears_on": [
+    {
+     "condition": 1,
+     "code": "A1/Z2",
+     "name": "Hospitals do not keep watch over the AI they use",
+     "points": "down",
+     "note": "weak context: abroad, a draft of an optional plan, and the monitoring falls on the maker for its own changes, not on providers"
+    }
+   ],
+   "criteria": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "note": "Guidance, not an investigation, so condition 8 does not move. It would apply in Great Britain only, once the 2026 regulations are laid before Parliament. To be weighed on January 4, 2027."
+  },
+  {
+   "number": 43,
+   "code": "gr8-02",
+   "date": "December 7, 2026",
+   "country": "United States",
+   "title": "Survey of 105 implementers at 64 institutions using AI-drafted replies to patient messages in clinical care: most respondents use neither qualitative nor quantitative patient feedback, 45% do no benchmarking, and monitoring is among the main barriers (JAMIA, online December 7, 2026; fieldwork December 2024 to February 2025)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43148506/",
+   "more": [],
+   "bears_on": [
+    {
+     "condition": 1,
+     "code": "A1/Z2",
+     "name": "Hospitals do not keep watch over the AI they use",
+     "points": "up",
+     "note": "the provider side of monitoring a generative tool in active clinical use: most respondents do not track patient feedback and nearly half do no benchmarking; a convenience sample (15% response) with fieldwork two years old; that the institutions are in the US is inferred from the authors"
+    }
+   ],
+   "criteria": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "note": "Read from the abstract. It fits the current score of condition 1, which cannot rise further. To be weighed on January 4, 2027."
+  },
+  {
+   "number": 44,
+   "code": "gr9-01",
+   "date": "December 16, 2026",
+   "country": "United States",
+   "title": "Wisconsin: the dominant EHR vendor was an influential voice in drafting proposed state legislation on AI in healthcare, including a sandbox for pilots; the bills still need the legislature (reported by STAT, December 16, 2026)",
+   "url": "https://www.statnews.com/2026/12/16/epic-systems-lobbying-wisconsin-health-ai-sandbox/",
+   "more": [
+    {
+     "label": "WBAY, on the legislative study committee, September 9, 2026",
+     "url": "https://www.wbay.com/2026/09/09/wisconsin-lawmakers-weigh-ai-regulation-healthcare/"
+    }
+   ],
+   "bears_on": [
+    {
+     "condition": 2,
+     "code": "A2",
+     "name": "States do not require them to",
+     "points": "down",
+     "note": "a state route to rules on AI pilots; it would lower the score only if the bills require monitoring or independent evaluation, which is not known"
+    },
+    {
+     "condition": 10,
+     "code": "Z9",
+     "name": "Lawmakers are looking for answers",
+     "points": "up",
+     "note": "state legislators at work on AI in healthcare; the score looks at Congress and federal agencies, so no change"
+    }
+   ],
+   "criteria": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "note": "The bill text was not read. To be weighed on January 4, 2027."
+  },
+  {
+   "number": 45,
+   "code": "gr9-02",
+   "date": "December 15, 2026",
+   "country": "United States",
+   "title": "AMA issue brief sets six core elements for state regulatory sandboxes for health AI, among them continuous monitoring of clinical performance, independent evaluation and authority to intervene; it counts seven states with sandbox laws or frameworks (December 15, 2026)",
+   "url": "https://www.ama-assn.org/press-center/ama-press-releases/ama-establishes-core-elements-healthcare-ai-regulatory-sandboxes",
+   "more": [],
+   "bears_on": [
+    {
+     "condition": 2,
+     "code": "A2",
+     "name": "States do not require them to",
+     "points": "down",
+     "note": "a template the largest physician association offers legislatures for 2027; a recommendation, not a rule, and sandbox laws are not duties for providers at large"
+    }
+   ],
+   "criteria": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "note": "Professional policy rather than a requirement, like [9] and [10]. To be weighed on January 4, 2027."
+  },
+  {
+   "number": 46,
+   "code": "gr10-01",
+   "date": "December 14, 2026",
+   "country": "Norway",
+   "title": "Norway: in five weeks of routine use of a commercial ambient scribe in oncology, psychiatry, ENT and orthopedic clinics at one hospital, 11.8% of clinicians' evaluation forms (42 of 355) reported at least one major error; 45% of errors arose in speech recognition alone and 33% in the language model's draft; no potential harm was graded severe (NEJM AI case study, December 14, 2026)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43184028/",
+   "more": [],
+   "bears_on": [
+    {
+     "condition": null,
+     "code": "Z4",
+     "name": "AI leaves a trace that can be read later",
+     "points": "up",
+     "note": "errors of a deployed scribe measured in routine care, not in simulated visits, and traced to their stage (speech recognition or the model's draft)"
+    },
+    {
+     "condition": 1,
+     "code": "A1/Z2",
+     "name": "Hospitals do not keep watch over the AI they use",
+     "points": "down",
+     "note": "weak and abroad: one hospital evaluating its own deployed scribe; self-reported forms with 61% returned"
+    }
+   ],
+   "criteria": [
+    false,
+    true,
+    null,
+    null,
+    null,
+    null
+   ],
+   "note": "Not an alert: no patient was seriously harmed, so it does not meet criterion 1. Potential harm was graded low or moderate in 88% of forms, considerable in 3 forms, and severe in none. To be weighed on January 4, 2027."
+  },
+  {
+   "number": 47,
+   "code": "gr10-02",
+   "date": "February 9, 2026",
+   "country": "United States",
+   "title": "Lawsuits over an AI-enhanced sinus surgery navigation system: a Reuters investigation counted FDA reports of at least 10 injured patients from late 2021 to November 2025, and two suits in Texas allege that the system contributed to injuries that ended in strokes; the companies deny it (February 9, 2026)",
+   "url": "https://www.reuters.com/investigations/ai-enters-operating-room-reports-arise-botched-surgeries-misidentified-body-2026-02-09/",
+   "more": [
+    {
+     "label": "Futurism",
+     "url": "https://futurism.com/health-medicine/ai-surgery-tool-injuring-patients-lawsuits"
+    },
+    {
+     "label": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/adding-ai-to-sinus-surgery-system-saw-malfunctions-rocket-from-eight-to-100-incidents-according-to-new-investigation-skull-puncturing-errors-are-the-stuff-of-nightmares"
+    },
+    {
+     "label": "AI Incident Database",
+     "url": "https://incidentdatabase.ai/entities/acclarent-trudi-navigation-system/"
+    }
+   ],
+   "bears_on": [
+    {
+     "condition": 7,
+     "code": "Z5",
+     "name": "Lawsuits open the records",
+     "points": "up",
+     "note": "harm lawsuits over AI used in care; no sign that discovery is under way"
+    }
+   ],
+   "criteria": [
+    true,
+    true,
+    false,
+    null,
+    null,
+    null
+   ],
+   "note": "Added on December 22, 2026. It is older than Kelsey, but it bears on condition 7. Read through secondary reports of the Reuters investigation. Criterion 3 is not met: the lawsuits and the device reports are allegations, FDA device reports are not meant to determine cause, and no authority has attributed the harm to the AI. Both suits were ongoing in those reports; no docket and no sign of discovery were found, so condition 7 stays at 0.5."
+  },
+  {
+   "number": 48,
+   "code": "gr12-01",
+   "date": "December 22, 2026",
+   "country": "United States",
+   "title": "US nurses push back on AI tools in their hospitals: in Florida, an AI scheduling tool reportedly assigned up to 15 patients per nurse; a union survey of more than 250 nurses reports understaffing and more risk to patients; in California, nurses picketed against a chart-summary tool and an ambient listening tool (The Guardian, December 22, 2026)",
+   "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+   "more": [],
+   "bears_on": [
+    {
+     "condition": null,
+     "code": "A7/Z8",
+     "name": "The public is not yet paying attention",
+     "points": "down",
+     "note": "national coverage of clinicians contesting AI deployed in hospitals, in the same week as a large strike"
+    }
+   ],
+   "criteria": [
+    false,
+    null,
+    false,
+    null,
+    null,
+    null
+   ],
+   "note": "Not an alert: no identifiable patient with serious harm and no finding by an authority. The scheduling tool is operational, so criterion 2 is doubtful, and no harm is alleged for the California tools."
+  },
+  {
+   "number": 49,
+   "code": "gr12-02",
+   "date": "December 21, 2026",
+   "country": "United States",
+   "title": "The union that represents about 25,000 Kaiser Permanente nurses in California held a 48-hour strike over AI (December 21 to 23, 2026): it asks for data protection, limits on nurses' liability when AI harms patients, and the right to refuse AI that nurses consider unsafe; it calls the clinical AI untested and unregulated, and Kaiser says AI does not replace clinical judgment (AP and CBS Bay Area)",
+   "url": "https://abc7.com/post/ap-us-kaiser-nurses-strike/20186956/",
+   "more": [],
+   "bears_on": [
+    {
+     "condition": null,
+     "code": "A7/Z8",
+     "name": "The public is not yet paying attention",
+     "points": "down",
+     "note": "a large strike over clinical AI with national wire coverage"
+    }
+   ],
+   "criteria": [
+    false,
+    true,
+    false,
+    null,
+    null,
+    null
+   ],
+   "note": "Not an alert: no patient harm case. The demands treat the risk as a problem of clinical AI in general, but there is no case to assess."
+  }
+ ]
+}

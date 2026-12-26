@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kelsey: the full forecast</title>
+<meta name="description" content="Every score, source, and step behind Kelsey, a public forecast of a serious case of patient harm linked to AI in the United States by December 2028.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1a1a19);--ink:light-dark(#121212,#ecece8);--mute:light-dark(#585853,#a9a9a2);--plane:light-dark(#d8d8d4,#3a3a37);--plane2:light-dark(#f1f1ef,#232321);--line:light-dark(#cfcfca,#3b3b38);--yel:#ffe600;--on-yel:#121212}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
+a:focus-visible,summary:focus-visible,li:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+h1,h2,h3{font-weight:600;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,4.4vw,52px);line-height:1.06}
+h2{font-size:clamp(26px,3vw,36px);line-height:1.12}
+h3{font-size:19px;line-height:1.3;letter-spacing:-.01em}
+p{margin:0;max-width:64ch;text-wrap:pretty}
+p+p{margin-top:14px}
+ul,ol{list-style:none;margin:0;padding:0}
+.band{padding-block:clamp(40px,5vw,72px);padding-left:max(5vw,18px,env(safe-area-inset-left,0px));padding-right:max(5vw,18px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1120px;margin:0 auto}
+.grey{background:var(--plane2)}
+.small{font-size:15px;color:var(--mute);line-height:1.5}
+.top{padding-top:22px}
+.bar{display:flex;justify-content:space-between;gap:16px;font-size:16px;margin-bottom:clamp(28px,4.4vw,52px)}
+.bar a{padding-block:10px;margin-block:-10px}
+.lede{font-size:clamp(18px,1.7vw,21px);line-height:1.45;margin-top:20px;max-width:58ch}
+.figs{display:grid;grid-template-columns:1.3fr repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:30px 0 16px}
+.figs li{background:var(--bg);padding:16px 18px;font-size:15px;line-height:1.4;color:var(--mute)}
+.figs b{display:block;font-size:clamp(30px,3.4vw,42px);line-height:1.1;letter-spacing:-.03em;font-weight:600;color:var(--ink);margin-bottom:4px}
+.figs+.small{max-width:88ch}
+.figs .key,.figs .key b{background:var(--yel);color:var(--on-yel)}
+.story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:20px clamp(28px,5vw,72px)}
+.rule{border-top:2px solid var(--ink);padding-top:26px}
+
+.crit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,3vw,44px);margin:24px 0;counter-reset:c}
+.crit li{position:relative;border-top:1px solid var(--line);padding:12px 0 16px 34px;font-size:16px;line-height:1.45;counter-increment:c}
+.crit li::before{content:counter(c);position:absolute;left:0;top:12px;font-weight:600}
+.crit b{display:block;font-weight:600}
+.case{background:var(--plane2);padding:clamp(18px,2.4vw,28px);margin-top:28px;font-size:16px}
+.case h3{margin-bottom:8px}
+.met{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:18px 0}
+.met li{background:var(--bg);padding:9px 12px;font-size:14px;line-height:1.35;color:var(--mute)}
+.met b{display:block;color:var(--ink);font-weight:600;font-size:15px}
+.met .yes,.met .yes b{background:var(--ink);color:var(--bg)}
+
+.cond{width:100%;border-collapse:collapse;margin-top:14px;font-size:16px;line-height:1.5}
+.cond th{text-align:left;font-size:14px;font-weight:500;color:var(--mute);padding:0 18px 8px 0;border-bottom:1px solid var(--ink)}
+.cond td{vertical-align:top;padding:16px 18px 18px 0;border-bottom:1px solid var(--line)}
+.cond td:nth-child(1){width:31%}
+.cond td:nth-child(2){width:112px}
+.cond td:nth-child(4){width:15%;padding-right:0}
+.cond td:last-child{padding-right:0}
+.cond h4{margin:0;font-size:17px;font-weight:600;line-height:1.35;letter-spacing:-.01em}
+.grp{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-top:42px}
+.grp+.cond{margin-top:18px}
+.grp span{flex:none;font-size:16px}
+.lvl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px;max-width:94px;margin:7px 0 5px}
+.lvl i{height:9px;background:var(--plane)}
+.lvl i.on{background:var(--yel);box-shadow:inset 0 0 0 1.5px #121212}
+summary{cursor:pointer}
+.fold{margin-top:8px;font-size:15px;color:var(--mute)}
+.fold p{margin-top:6px}
+.cites a{display:inline-block;padding:2px 3px;margin-right:4px}
+.ctx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px clamp(24px,3vw,44px);margin:16px 0}
+.ctx li{border-top:1px solid var(--line);padding-top:12px;font-size:16px;color:var(--ink)}
+
+.tl{position:relative;height:12px;background:var(--plane);margin:28px 0 8px}
+.tl i{position:absolute;top:-3px;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:var(--bg);border:2.5px solid var(--ink)}
+.tl i.now{background:var(--yel)}
+.ends{display:flex;justify-content:space-between;font-size:14px;color:var(--mute)}
+.dates{margin-top:20px}
+.dates li{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr);gap:4px 20px;border-top:1px solid var(--line);padding:12px 0 14px;font-size:16px;line-height:1.45}
+.dates b{font-weight:600}
+.dates span{display:block;color:var(--mute);font-size:15px;margin-top:2px}
+
+.how{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:36px clamp(28px,4.4vw,60px);margin-top:28px;align-items:start}
+.steps{counter-reset:s}
+.steps li{position:relative;padding:0 0 18px 40px;font-size:16px;counter-increment:s}
+.steps span{display:block;margin-top:2px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:-1px;width:26px;height:26px;line-height:26px;text-align:center;border-radius:50%;background:var(--ink);color:var(--bg);font-size:14px;font-weight:600}
+figure{margin:0}
+figure h3{margin-bottom:10px}
+#map{position:relative;height:clamp(360px,40vw,460px)}
+#map svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+#map text{font:13.5px "Hanken Grotesk",system-ui,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--plane2);stroke-width:4px;stroke-linejoin:round}
+figcaption{margin-top:10px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px clamp(28px,4.4vw,60px)}
+.two h3{margin-bottom:6px}
+.two li,.two p{font-size:16px}
+.how+.two{margin-top:30px;border-top:1px solid var(--line);padding-top:26px}
+.log b{font-weight:600}
+.log p{margin-top:0}
+.log p+p{margin-top:12px}
+
+.src{margin-top:26px;border-bottom:1px solid var(--line)}
+.src details{border-top:1px solid var(--line)}
+.src summary{display:grid;grid-template-columns:18px minmax(0,1fr) auto;gap:12px;align-items:baseline;padding:14px 0;font-weight:600;list-style:none}
+.src summary::-webkit-details-marker{display:none}
+.src summary::before{content:"+";font-weight:500;font-size:20px;line-height:1}
+.src details[open]>summary::before{content:"–"}
+.src summary span{font-weight:400;font-size:15px;color:var(--mute);white-space:nowrap}
+.src ol{padding:0 0 16px 30px}
+.src li{display:grid;grid-template-columns:42px minmax(0,1fr);gap:4px 10px;border-top:1px solid var(--line);padding:14px 0;font-size:16px;line-height:1.5}
+.src li:target{background:var(--plane2);box-shadow:0 0 0 10px var(--plane2)}
+.src li>b{font-weight:600}
+.src .small{margin-top:5px}
+.src li p{max-width:76ch}
+.say{margin-top:32px}
+.end{font-size:16px;padding-block:32px}
+
+@media(max-width:860px){
+ .story,.how,.two{grid-template-columns:minmax(0,1fr)}
+ .figs{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .figs .key{grid-column:1/-1}
+ .cond thead{display:none}
+ .cond,.cond tbody{display:block}
+ .cond tr{display:grid;grid-template-columns:minmax(0,1fr) 94px;gap:8px 18px;border-bottom:1px solid var(--line);padding:16px 0 18px}
+ .cond td,.cond td:nth-child(n){width:auto;padding:0;border:0}
+ .cond td:nth-child(n+3){grid-column:1/-1}
+ .cond td[data-l]::before{content:attr(data-l) " ";color:var(--mute);font-size:15px}
+}
+@media(max-width:560px){
+ .crit,.ctx,.met{grid-template-columns:minmax(0,1fr)}
+ .figs{grid-template-columns:minmax(0,1fr)}
+ .dates li{grid-template-columns:minmax(0,1fr)}
+ .src ol{padding-left:0}
+}
+</style>
+</head>
+<body>
+<header class="band grey top"><div class="wrap">
+ <div class="bar"><b>Kelsey</b><a href="index.html">Back to the front page</a></div>
+ <h1>The full forecast: every score and source</h1>
+ <p class="lede"><b>35%</b> is Kelsey’s estimate, as of December 24, 2026, of the chance that, by the end of December 2028, a serious case of patient harm linked to AI makes national news in the United States, is investigated by an authority, and forces institutions to respond.</p>
+ <p class="lede">By these scores, most safeguards are weak, which raises the estimate. The outside witnesses who could bring a case to light are only partly at work, which holds it down.</p>
+ <ul class="figs">
+  <li class="key"><b>35%</b>Estimate, with a range of 29 to 41%</li>
+  <li><b>0.79</b>How weak the safeguards are, from 0 to 1 (conditions 1 to 6)</li>
+  <li><b>0.56</b>How many outside witnesses are at work, from 0 to 1 (conditions 7 to 10)</li>
+  <li><b>0</b>Alerts so far: cases that meet the first three criteria</li>
+ </ul>
+ <p class="small">Kelsey reads its sources twice a week, on Mondays and Thursdays. The estimate has been 35% in all 13 readings since November 16, 2026; no score has changed.</p>
+</div></header>
+
+<main>
+<section class="band" id="criteria"><div class="wrap story">
+ <h2>What counts as a case</h2>
+ <div>
+  <p>Kelsey forecasts one thing: a case that meets all six criteria. This project calls it a “moment,” short for “thalidomide moment.”</p>
+  <ol class="crit">
+   <li><b>Serious harm.</b> One or more patients die or are seriously harmed.</li>
+   <li><b>AI used in care.</b> A healthcare provider or its clinicians used the AI, or care had come to depend on an AI that was not there.</li>
+   <li><b>An authority makes the link.</b> An authority or a peer-reviewed study investigates or establishes that the AI contributed.</li>
+   <li><b>National news.</b> Three national US outlets cover it within 30 days.</li>
+   <li><b>Seen as a problem of clinical AI.</b> The coverage frames it that way.</li>
+   <li><b>Institutions respond.</b> A first response comes within 90 days.</li>
+  </ol>
+  <p>A case that meets the first three is an <b>alert</b>. Kelsey follows it until it is resolved or goes 12 months without news.</p>
+  <p><b>What does not count:</b> chatbots that patients use on their own, payers’ algorithms, and harm limited to privacy, consent, or billing.</p>
+  <div class="case">
+   <h3>The closest case so far</h3>
+   <p><a href="https://www.reuters.com/investigations/ai-enters-operating-room-reports-arise-botched-surgeries-misidentified-body-2026-02-09/">Lawsuits over an AI-enhanced sinus surgery navigation system: a Reuters investigation counted FDA reports of at least 10 injured patients from late 2021 to November 2025, and two suits in Texas allege that the system contributed to injuries that ended in strokes; the companies deny it (February 9, 2026)</a></p>
+   <ul class="met"><li class=yes>1. Serious harm<b>Met</b></li><li class=yes>2. AI used in care<b>Met</b></li><li>3. An authority makes the link<b>Not met</b></li><li>4. National news<b>Not assessed</b></li><li>5. Seen as a problem of clinical AI<b>Not assessed</b></li><li>6. Institutions respond<b>Not assessed</b></li></ul>
+   <p>The first two criteria are met. The third is not: the lawsuits and the device reports are allegations, FDA device reports are not meant to determine cause, and no authority has attributed the harm to the AI. Both suits were ongoing when last reported. <a href="#source-47" aria-label="Source 47">[47]</a></p>
+  </div>
+ </div>
+</div></section>
+
+<section class="band" id="conditions" style="padding-top:0"><div class="wrap rule">
+ <h2>The ten conditions</h2>
+ <p style="margin-top:16px">Each condition is scored in five steps, from 0 to 1. A higher score raises the estimate. No score has changed since the first reading, on November 16, 2026.</p>
+ <div class="grp"><h3>Is anyone checking from the inside?</h3><span>Average 0.79</span></div>
+ <table class="cond">
+  <thead><tr><th scope="col">Condition</th><th scope="col">Score</th><th scope="col">Why</th><th scope="col">Sources</th></tr></thead>
+  <tbody>
+   <tr id="condition-1">
+    <td><h4>1. Hospitals do not keep watch over the AI they use</h4><span class="small">Monitoring in use</span>
+     <details class="fold"><summary>What 0 and 1 mean</summary><p><b>0:</b> Most providers monitor the performance and safety of their tools.</p><p><b>1:</b> Most providers do not watch their tools.</p></details></td>
+    <td><div class="lvl" role="img" aria-label="4 of 4 steps"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>1</td>
+    <td>This score was set from the 2023 hospital survey <a href="#source-20" aria-label="Source 20">[20]</a>, which did not ask about monitoring after deployment. Recent weeks brought plans and a pilot <a href="#source-30" aria-label="Source 30">[30]</a> <a href="#source-38" aria-label="Source 38">[38]</a>, one health system’s study of its own scribes <a href="#source-35" aria-label="Source 35">[35]</a> and a sandbox abroad <a href="#source-32" aria-label="Source 32">[32]</a>. In France, a screening AI ran in about 1,240 pharmacies until a regulator stepped in <a href="#source-37" aria-label="Source 37">[37]</a>. Under review: in the <a href="https://www.healthit.gov/sites/default/files/2025-09/hospital-trends-use-evaluation-and-governance-predictive-ai-2023-2024.pdf">2024 round of the same survey</a>, 79% of hospitals that use predictive AI reported evaluating or monitoring it after deployment, and 58% did so for all or most of their models. The answers are self-reported and leave out generative AI. The score may go down on January 4, 2027.</td>
+    <td data-l="Sources"><span class="cites"><a href="#source-1" aria-label="Source 1">[1]</a><a href="#source-20" aria-label="Source 20">[20]</a><a href="#source-30" aria-label="Source 30">[30]</a><a href="#source-32" aria-label="Source 32">[32]</a><a href="#source-35" aria-label="Source 35">[35]</a><a href="#source-37" aria-label="Source 37">[37]</a><a href="#source-38" aria-label="Source 38">[38]</a></span></td>
+   </tr>
+   <tr id="condition-2">
+    <td><h4>2. States do not require them to</h4><span class="small">Mandatory state rules</span>
+     <details class="fold"><summary>What 0 and 1 mean</summary><p><b>0:</b> Several states require providers to monitor or report.</p><p><b>1:</b> No state requires it.</p></details></td>
+    <td><div class="lvl" role="img" aria-label="3 of 4 steps"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>0.75</td>
+    <td>No state requirement is in force today. California SB 503 starts on January 1, 2027, and federal pressure against state rules grew: CMS’s roadmap seeks to preempt them <a href="#source-30" aria-label="Source 30">[30]</a>.</td>
+    <td data-l="Sources"><span class="cites"><a href="#source-21" aria-label="Source 21">[21]</a><a href="#source-30" aria-label="Source 30">[30]</a></span></td>
+   </tr>
+   <tr id="condition-3">
+    <td><h4>3. Accreditors do not require it either</h4><span class="small">Accreditation</span>
+     <details class="fold"><summary>What 0 and 1 mean</summary><p><b>0:</b> Certification that includes monitoring is the norm.</p><p><b>1:</b> No accreditation covers monitoring.</p></details></td>
+    <td><div class="lvl" role="img" aria-label="3 of 4 steps"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>0.75</td>
+    <td>A certification that covers monitoring exists, but it is voluntary and very few systems hold it. No new certifications were found.</td>
+    <td data-l="Sources"><span class="cites"><a href="#source-22" aria-label="Source 22">[22]</a><a href="#source-37" aria-label="Source 37">[37]</a></span></td>
+   </tr>
+   <tr id="condition-4">
+    <td><h4>4. Staff use AI tools that no one approved</h4><span class="small">Shadow AI</span>
+     <details class="fold"><summary>What 0 and 1 mean</summary><p><b>0:</b> Approved tools are available and unsanctioned use is low.</p><p><b>1:</b> Clinicians widely use unmonitored general-purpose chatbots in care, or pass patient information to them.</p></details></td>
+    <td><div class="lvl" role="img" aria-label="3 of 4 steps"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>0.75</td>
+    <td>Unsanctioned use is substantial (17% had used unauthorized tools). A survey of primary care physicians shows heavy AI use with little training, but it does not say whether the tools are approved <a href="#source-31" aria-label="Source 31">[31]</a>.</td>
+    <td data-l="Sources"><span class="cites"><a href="#source-23" aria-label="Source 23">[23]</a><a href="#source-31" aria-label="Source 31">[31]</a></span></td>
+   </tr>
+   <tr id="condition-5">
+    <td><h4>5. Problems with AI are not reported</h4><span class="small">AI event reporting</span>
+     <details class="fold"><summary>What 0 and 1 mean</summary><p><b>0:</b> Routine, through known channels.</p><p><b>1:</b> No channel, or voluntary and unused.</p></details></td>
+    <td><div class="lvl" role="img" aria-label="3 of 4 steps"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>0.75</td>
+    <td>Mandatory device reports reach FDA for cleared AI devices; for the rest of clinical AI, reporting is voluntary. FDA’s new performance monitoring contract <a href="#source-38" aria-label="Source 38">[38]</a> would add a channel, but it is recruiting until March 2027 and covers devices only.</td>
+    <td data-l="Sources"><span class="cites"><a href="#source-4" aria-label="Source 4">[4]</a><a href="#source-7" aria-label="Source 7">[7]</a><a href="#source-24" aria-label="Source 24">[24]</a><a href="#source-30" aria-label="Source 30">[30]</a><a href="#source-38" aria-label="Source 38">[38]</a></span></td>
+   </tr>
+   <tr id="condition-6">
+    <td><h4>6. Companies say little about how their AI works</h4><span class="small">Vendor transparency</span>
+     <details class="fold"><summary>What 0 and 1 mean</summary><p><b>0:</b> Model documentation available to deployers.</p><p><b>1:</b> No model documentation.</p></details></td>
+    <td><div class="lvl" role="img" aria-label="3 of 4 steps"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>0.75</td>
+    <td>Certified EHRs must still document predictive tools until December 28, 2026; elsewhere, documentation is thin.</td>
+    <td data-l="Sources"><span class="cites"><a href="#source-2" aria-label="Source 2">[2]</a><a href="#source-8" aria-label="Source 8">[8]</a><a href="#source-9" aria-label="Source 9">[9]</a></span></td>
+   </tr>
+  </tbody>
+ </table>
+ <div class="grp"><h3>Could a case come to light?</h3><span>Average 0.56</span></div>
+ <table class="cond">
+  <thead><tr><th scope="col">Condition</th><th scope="col">Score</th><th scope="col">Why</th><th scope="col">Sources</th></tr></thead>
+  <tbody>
+   <tr id="condition-7">
+    <td><h4>7. Lawsuits open the records</h4><span class="small">Litigation that opens records</span>
+     <details class="fold"><summary>What 0 and 1 mean</summary><p><b>0:</b> No lawsuits over clinical AI.</p><p><b>1:</b> Harm lawsuits with access to audit logs.</p></details></td>
+    <td><div class="lvl" role="img" aria-label="2 of 4 steps"><i class="on"></i><i class="on"></i><i></i><i></i></div>0.5</td>
+    <td>Lawsuits against health systems over scribes are about consent, not harm. The discovery route works against a payer’s algorithm, which Kelsey does not count. The hospital’s response in the federal scribe suit <a href="#source-34" aria-label="Source 34">[34]</a>, due on December 15, was extended to a date not yet known. Harm lawsuits over an AI-enhanced sinus surgery navigation system <a href="#source-47" aria-label="Source 47">[47]</a> were still ongoing when last reported, but no docket or sign of discovery was found, so the score stays at 0.5.</td>
+    <td data-l="Sources"><span class="cites"><a href="#source-10" aria-label="Source 10">[10]</a><a href="#source-13" aria-label="Source 13">[13]</a><a href="#source-29" aria-label="Source 29">[29]</a><a href="#source-34" aria-label="Source 34">[34]</a><a href="#source-47" aria-label="Source 47">[47]</a></span></td>
+   </tr>
+   <tr id="condition-8">
+    <td><h4>8. Safety investigators take up cases</h4><span class="small">Official investigations</span>
+     <details class="fold"><summary>What 0 and 1 mean</summary><p><b>0:</b> No regulator or safety investigator has AI cases.</p><p><b>1:</b> Regulators and safety investigators have cases of harm from clinical AI, in the US or in a country whose cases can reach US news.</p></details></td>
+    <td><div class="lvl" role="img" aria-label="2 of 4 steps"><i class="on"></i><i class="on"></i><i></i><i></i></div>0.5</td>
+    <td>HSSIB, England’s safety investigators, is studying AI that writes clinical notes <a href="#source-19" aria-label="Source 19">[19]</a>, in a country whose cases can reach US news, but without a specific incident behind it and without a report yet; the Ontario audit <a href="#source-27" aria-label="Source 27">[27]</a> used simulated visits; the French regulator <a href="#source-37" aria-label="Source 37">[37]</a> ruled on the device’s certification, not on harm. The UK’s draft change-control guidance <a href="#source-42" aria-label="Source 42">[42]</a> is regulation, not an investigation.</td>
+    <td data-l="Sources"><span class="cites"><a href="#source-17" aria-label="Source 17">[17]</a><a href="#source-19" aria-label="Source 19">[19]</a><a href="#source-27" aria-label="Source 27">[27]</a><a href="#source-37" aria-label="Source 37">[37]</a><a href="#source-42" aria-label="Source 42">[42]</a></span></td>
+   </tr>
+   <tr id="condition-9">
+    <td><h4>9. Attorneys general and agencies step in</h4><span class="small">Attorneys general and agencies</span>
+     <details class="fold"><summary>What 0 and 1 mean</summary><p><b>0:</b> No actions.</p><p><b>1:</b> Actions with subpoena power on clinical AI.</p></details></td>
+    <td><div class="lvl" role="img" aria-label="2 of 4 steps"><i class="on"></i><i class="on"></i><i></i><i></i></div>0.5</td>
+    <td>Isolated actions: one settlement with a clinical AI vendor (2024) and an inquiry into consumer chatbots (2025). FDA’s surveillance contract is not enforcement.</td>
+    <td data-l="Sources"><span class="cites"><a href="#source-25" aria-label="Source 25">[25]</a></span></td>
+   </tr>
+   <tr id="condition-10">
+    <td><h4>10. Lawmakers are looking for answers</h4><span class="small">Receptive institutions</span>
+     <details class="fold"><summary>What 0 and 1 mean</summary><p><b>0:</b> Legislators and agencies uninterested in AI oversight.</p><p><b>1:</b> Legislators looking for oversight topics, with the power to hold hearings.</p></details></td>
+    <td><div class="lvl" role="img" aria-label="3 of 4 steps"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>0.75</td>
+    <td>Hearings and a draft bill on health AI exist; the committees that would look for oversight cases change hands in January 2027. The medical boards are drafting their own framework <a href="#source-41" aria-label="Source 41">[41]</a>, but they are not legislators. State legislators are at work too <a href="#source-44" aria-label="Source 44">[44]</a>, but this score looks at Congress and federal agencies.</td>
+    <td data-l="Sources"><span class="cites"><a href="#source-14" aria-label="Source 14">[14]</a><a href="#source-15" aria-label="Source 15">[15]</a><a href="#source-41" aria-label="Source 41">[41]</a><a href="#source-44" aria-label="Source 44">[44]</a></span></td>
+   </tr>
+  </tbody>
+ </table>
+ <details class="fold" style="margin-top:28px;font-size:16px">
+  <summary>Also watched, outside the formula</summary>
+  <p>The first two would be true whether or not hospitals watched their AI. The third could push either way.</p>
+  <ul class="ctx"><li><b>AI is already widely used in care</b>. Score 0.75. <span class="cites"><a href="#source-18" aria-label="Source 18">[18]</a><a href="#source-26" aria-label="Source 26">[26]</a><a href="#source-31" aria-label="Source 31">[31]</a></span></li><li><b>AI leaves a trace that can be read later</b>. Score 0.75. <span class="cites"><a href="#source-18" aria-label="Source 18">[18]</a><a href="#source-35" aria-label="Source 35">[35]</a><a href="#source-37" aria-label="Source 37">[37]</a><a href="#source-39" aria-label="Source 39">[39]</a><a href="#source-46" aria-label="Source 46">[46]</a></span></li><li><b>The public is not yet paying attention</b>. Score 0.5. <span class="cites"><a href="#source-16" aria-label="Source 16">[16]</a><a href="#source-28" aria-label="Source 28">[28]</a><a href="#source-40" aria-label="Source 40">[40]</a><a href="#source-48" aria-label="Source 48">[48]</a><a href="#source-49" aria-label="Source 49">[49]</a></span></li></ul>
+ </details>
+</div></section>
+
+<section class="band" id="moves" style="padding-top:0"><div class="wrap rule story">
+ <h2>What could move the estimate</h2>
+ <div>
+  <p>One step up or down in any of the four outside-witness conditions moves the estimate by about 3 points. One step in any of the six safeguards moves it by about 1.5. The witnesses move it more because there are fewer of them and every condition counts the same within its group.</p>
+  <h3 style="margin-top:34px">Dates to watch</h3>
+  <div class="tl" role="img" aria-label="Timeline from November 2026 to December 2028, with today and the dates listed below."><i style="left:6.1%"></i><i style="left:6.6%"></i><i style="left:8.4%"></i><i style="left:16.0%"></i><i style="left:19.9%"></i><i style="left:31.6%"></i><i class="now" style="left:5.6%"></i></div>
+  <div class="ends"><span>November 2026</span><span>December 2028</span></div>
+  <ul class="dates">
+   <li><b>December 28, 2026</b><div>HTI-5 final rule takes effect and removes the model-card requirement <a href="#source-8" aria-label="Source 8">[8]</a><span>Could raise condition 6.</span></div></li>
+   <li><b>January 1, 2027</b><div>California SB 503 takes effect <a href="#source-21" aria-label="Source 21">[21]</a><span>Could lower condition 2.</span></div></li>
+   <li><b>January 2027</b><div>New congressional majorities; new chairs of the Senate’s health and finance committees <a href="#source-15" aria-label="Source 15">[15]</a><span>Bears on condition 10, in either direction.</span></div></li>
+   <li><b>March 2027</b><div>Recruitment closes for FDA’s real-world performance monitoring of AI devices in US hospitals <a href="#source-38" aria-label="Source 38">[38]</a><span>Could lower conditions 1 and 5, once hospitals report through it.</span></div></li>
+   <li><b>April 2027</b><div>The medical boards’ delegates vote on the draft AI framework; comments close on February 3, 2027 <a href="#source-41" aria-label="Source 41">[41]</a><span>Could lower condition 1, if the framework assigns monitoring to a responsible licensee.</span></div></li>
+   <li><b>Summer 2027</b><div>Report on ambient voice technology by HSSIB, England’s safety investigators; not published yet on December 7, 2026 <a href="#source-19" aria-label="Source 19">[19]</a><span>Could raise condition 8. It could be an alert by itself if it counts patients with serious harm.</span></div></li>
+  </ul>
+ </div>
+</div></section>
+
+<section class="band grey" id="method"><div class="wrap">
+ <h2>How the number is made</h2>
+ <div class="how">
+  <ol class="steps">
+   <li><b>Score.</b> Each of the ten conditions gets a score from 0 to 1.</li>
+   <li><b>Average.</b> The six safeguard scores average 0.792. The four witness scores average 0.562.</li>
+   <li><b>Multiply.</b> 0.792 × 0.562 = 0.445. The two are multiplied because the forecast needs both: harm that no one sees does not become a public case.</li>
+   <li><b>Place it between two extremes.</b> Written before the first reading: about 7.5% if hospitals watched the AI they use, and about 70% if nobody inside watched and many outside did. <span>7.5 + (70 − 7.5) × 0.445 = 35%.</span></li>
+   <li><b>Range.</b> The same sum with the low and the high end of each extreme (5 to 10%, 60 to 80%) gives 29 to 41%.</li>
+   <li><b>Time.</b> The estimate looks at most 24 months ahead. From January 2027 on, less than that is left, so it falls slowly even if nothing else changes.</li>
+  </ol>
+  <figure>
+   <h3>Where today sits</h3>
+   <div id="map" role="img" aria-label="Map of the estimate. Across, how weak the safeguards are: 0.79 today. Up, how many outside witnesses are at work: 0.56 today. The estimate rises toward the top right corner, where both are high."></div>
+   <figcaption class="small">Each line joins points with the same estimate; stronger shading means more likely. The open circles show where the estimate would go if one condition rose one step.</figcaption>
+  </figure>
+ </div>
+ <div class="two">
+  <div>
+   <h3>Where the scores come from</h3>
+   <p>An AI model, Claude, searches public sources twice a week and sets the scores under written rules that the author approves. It reads news, court dockets, FDA adverse event reports, PubMed, and regulators. The safeguards are scored again once a month; the witnesses, at every reading.</p>
+  </div>
+  <div class="log">
+   <h3>Changes to the rules</h3>
+   <p><b>December 24, 2026.</b> The end of the forecast moved from November 10, 2028, to December 31, 2028. That raised the day’s estimate from 34% to 35% with no change in the scores, and every reading was recalculated for the new end.</p>
+   <p><b>December 22, 2026.</b> The six criteria were aligned with a revised definition: serious harm counted in a peer-reviewed study now qualifies, as does harm in care that depended on an AI that was not there, and the AI may be one contributing factor among others. The two extremes were set before this change, which makes a case slightly more likely, so the estimate may run a little low.</p>
+  </div>
+ </div>
+</div></section>
+
+<section class="band" id="limits"><div class="wrap">
+ <h2>Limits</h2>
+ <ul class="two" style="margin-top:28px">
+  <li><h3>The extremes are a judgment</h3>The two ends of the scale come from scenarios, not from data. They shape the estimate as much as the scores do.</li>
+  <li><h3>The formula is a choice</h3>Averaging the two groups instead of multiplying them would give 50%. Using only the witnesses would give 43%.</li>
+  <li><h3>Every condition weighs the same</h3>Nothing shows yet that they should. The weights are due for review in January 2027. If they change, the estimate may move because of the method and not because of new facts.</li>
+  <li><h3>An AI sets the scores</h3>It can misread a source or miss one, and it is judging the risks of its own kind.</li>
+  <li><h3>It sees only what becomes public</h3>Harm that is never reported, investigated, or published does not enter. Most sources are in English and from the United States.</li>
+  <li><h3>There is no track record</h3>Kelsey began in November 2026, and it forecasts a single event. It will take time to tell a good forecast from a lucky one.</li>
+  <li><h3>One score is in doubt</h3>Condition 1 is under review: in a 2024 survey, <a href="https://www.healthit.gov/sites/default/files/2025-09/hospital-trends-use-evaluation-and-governance-predictive-ai-2023-2024.pdf">79% of hospitals that use predictive AI</a> said they evaluate or monitor it. One step down would lower the estimate by about 1.5 points.</li>
+ </ul>
+</div></section>
+
+<section class="band" id="sources" style="padding-top:0"><div class="wrap rule">
+ <h2>Every source: all 49</h2>
+ <p style="margin-top:16px">Grouped by the condition they bear on most. Open a group to read them.</p>
+ <div class="src">
+  <details><summary>1. Hospitals do not keep watch over the AI they use<span>12 sources</span></summary>
+   <ol>
+    <li id="source-1" tabindex="-1"><b>1</b><div><p><a href="https://pubmed.ncbi.nlm.nih.gov/42512568/">Scoping review: evidence of live monitoring of deployed clinical AI is scarce</a></p><p class="small">July 8, 2026 · International</p><p class="small"><b>Points condition 1 up:</b> 18 studies; live monitoring rarely documented.</p></div></li>
+    <li id="source-2" tabindex="-1"><b>2</b><div><p><a href="https://pubmed.ncbi.nlm.nih.gov/42869613/">Commercial deterioration model performs far worse in some services than the hospital average shows</a></p><p class="small">October 13, 2026 · United States</p><p class="small"><b>Points condition 1 up:</b> hospital-wide averages hide service-level failure.</p><p class="small"><b>Points condition 6 up:</b> vendor performance claims do not hold by service.</p><p class="small"><b>Note:</b> No patient harm reported.</p></div></li>
+    <li id="source-3" tabindex="-1"><b>3</b><div><p><a href="https://pubmed.ncbi.nlm.nih.gov/42933474/">Children’s hospital trial of an AI fracture aid: value limited by false results and the burden of post-deployment monitoring</a></p><p class="small">October 26, 2026 · United States</p><p class="small"><b>Points condition 1 up:</b> monitoring treated as a burden.</p></div></li>
+    <li id="source-4" tabindex="-1"><b>4</b><div><p><a href="https://api.fda.gov/device/event.json?search=report_number:%22MW6003224%22">Pathology AI used to select trial patients ran an older model version for months; found through a support request</a></p><p class="small">September 10, 2026 · Europe, reported in the United States</p><p class="small"><b>Points condition 1 up:</b> found by a support ticket, not by performance monitoring.</p><p class="small"><b>Points condition 5 down:</b> reported through the FDA device channel.</p><p class="small"><b>Note:</b> Not an alert: no serious harm was identified (criterion 1), and the finding is the manufacturer’s own (criterion 3).</p></div></li>
+    <li id="source-6" tabindex="-1"><b>6</b><div><p><a href="https://api.fda.gov/device/event.json?search=report_number:%222182208-2026-51314%22">Implantable cardiac monitor AI filter discarded true arrhythmia episodes; one seen by a clinician, not by remote monitoring</a></p><p class="small">March 6, 2026 · United States</p><p class="small"><b>Points condition 1 up:</b> failure caught by chance, not by monitoring.</p><p class="small"><b>Points condition 5 down:</b> reported through the FDA device channel.</p><p class="small"><b>Note:</b> No injury reported, so it does not meet criterion 1.</p></div></li>
+    <li id="source-10" tabindex="-1"><b>10</b><div><p><a href="https://www.ama-assn.org/system/files/liability-clinical-ai-issue-brief.pdf">AMA issue brief places local validation and monitoring within the deployer’s duty of care</a></p><p class="small">October 29, 2026 · United States</p><p class="small"><b>Points condition 1 down:</b> pressure toward monitoring, no effect yet.</p><p class="small"><b>Points condition 7 up:</b> a basis for harm claims against deployers.</p></div></li>
+    <li id="source-20" tabindex="-1"><b>20</b><div><p><a href="https://pubmed.ncbi.nlm.nih.gov/39761454/">In the 2023 AHA survey, 61% of hospitals using predictive models evaluated accuracy locally and 44% evaluated bias; evaluation, not monitoring (Nong et al., 2025)</a></p><p class="small">January 2025 · United States · Also: <a href="https://healthit.gov/data/data-briefs/hospital-trends-use-evaluation-and-governance-predictive-ai-2023-2024/">the 2024 round of the survey, ASTP Data Brief 80</a></p><p class="small"><b>Points condition 1 up:</b> evaluation before use is partial; the 2023 survey did not ask about monitoring after deployment.</p><p class="small"><b>Note:</b> Known before the first reading. Nong P et al. Health Affairs 2025;44(1):90-98, from the 2023 AHA Annual Survey IT Supplement.</p></div></li>
+    <li id="source-32" tabindex="-1"><b>32</b><div><p><a href="https://www.gov.uk/government/publications/apply-for-the-ai-in-mental-health-airlock">UK medicines regulator and NICE open a regulatory sandbox for methods that detect, assess, mitigate or monitor AI risks in mental health technologies (hallucination, unsafe clinical advice, model drift); applications until January 22, 2027</a></p><p class="small">November 23, 2026 · United Kingdom</p><p class="small"><b>Points condition 1 down:</b> a regulator seeking monitoring methods, abroad; no requirement on providers.</p><p class="small"><b>Note:</b> A sandbox, not a case or a rule, and outside the US. Weighed on December 7, 2026: no change.</p></div></li>
+    <li id="source-35" tabindex="-1"><b>35</b><div><p><a href="https://pubmed.ncbi.nlm.nih.gov/43077293/">Academic health system compares two deployed ambient scribes over 90 days: 76% accuracy on note elements in simulated encounters, used in about a third of visits, adoption below 40% because of the burden of checking notes; authors call continuous monitoring essential (JAMIA, November 24, 2026)</a></p><p class="small">November 24, 2026 · United States</p><p class="small"><b>Points condition 1 down:</b> one provider evaluating deployed tools after deployment; a study, not routine monitoring.</p><p class="small"><b>Also watched, “AI leaves a trace that can be read later”:</b> AI-written notes with a quarter of elements wrong in simulated encounters leave a readable trace.</p><p class="small"><b>Note:</b> A study, not a case. Weighed on December 7, 2026: no change.</p></div></li>
+    <li id="source-41" tabindex="-1"><b>41</b><div><p><a href="https://www.ama-assn.org/press-center/ama-press-releases/ama-fsmb-issue-report-ai-accountability-medicine">Federation of state medical boards publishes a draft framework for regulating AI that performs tasks that would be the practice of medicine if done by a person: federal review, state boards, a designated responsible licensee in the health system or the developer, and a shared registry of capability limits, deployment and accountability (reported by STAT, December 9, 2026; the boards’ delegates vote in April 2027)</a></p><p class="small">December 2026 · United States</p><p class="small"><b>Points condition 1 down:</b> a designated responsible licensee could make someone answerable for deployed AI; draft, and not verified that it assigns performance monitoring.</p><p class="small"><b>Points condition 10 up:</b> regulators of the profession working on AI oversight; not legislators, no hearing.</p><p class="small"><b>Note:</b> The draft itself was not read. The link is the AMA release of November 12, 2026, on its joint work with the boards, which lists safe deployment and monitoring as future work. A draft, not a rule, so condition 10 does not move. To be weighed on January 4, 2027.</p></div></li>
+    <li id="source-42" tabindex="-1"><b>42</b><div><p><a href="https://www.gov.uk/government/consultations/draft-guidance-on-predetermined-change-control-plans-pccps">UK medicines regulator opens consultation on draft guidance for planned changes in software and AI medical devices: for each planned change the maker sets monitoring indicators, data sources, thresholds that prompt an investigation, and criteria to pause or roll back, and tells its approved body within 10 working days (consultation December 11, 2026, to February 12, 2027)</a></p><p class="small">December 11, 2026 · United Kingdom</p><p class="small"><b>Points condition 1 down:</b> weak context: abroad, a draft of an optional plan, and the monitoring falls on the maker for its own changes, not on providers.</p><p class="small"><b>Note:</b> Guidance, not an investigation, so condition 8 does not move. It would apply in Great Britain only, once the 2026 regulations are laid before Parliament. To be weighed on January 4, 2027.</p></div></li>
+    <li id="source-43" tabindex="-1"><b>43</b><div><p><a href="https://pubmed.ncbi.nlm.nih.gov/43148506/">Survey of 105 implementers at 64 institutions using AI-drafted replies to patient messages in clinical care: most respondents use neither qualitative nor quantitative patient feedback, 45% do no benchmarking, and monitoring is among the main barriers (JAMIA, online December 7, 2026; fieldwork December 2024 to February 2025)</a></p><p class="small">December 7, 2026 · United States</p><p class="small"><b>Points condition 1 up:</b> the provider side of monitoring a generative tool in active clinical use: most respondents do not track patient feedback and nearly half do no benchmarking; a convenience sample (15% response) with fieldwork two years old; that the institutions are in the US is inferred from the authors.</p><p class="small"><b>Note:</b> Read from the abstract. It fits the current score of condition 1, which cannot rise further. To be weighed on January 4, 2027.</p></div></li>
+   </ol>
+  </details>
+  <details><summary>2. States do not require them to<span>3 sources</span></summary>
+   <ol>
+    <li id="source-21" tabindex="-1"><b>21</b><div><p><a href="https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB503">California SB 503, in force from January 1, 2027, is the only state law found that requires providers to monitor clinical AI; Executive Order 14365 pushes against state AI laws</a></p><p class="small">Dec 2025 to Jan 2027 · United States · Also: <a href="https://www.federalregister.gov/documents/2025/12/16/2025-23092/ensuring-a-national-policy-framework-for-artificial-intelligence">Executive Order 14365, Federal Register</a>; <a href="https://www.manatt.com/insights/white-papers/2026/q3-health-ai-tracker-federal-agencies-california-and-utah-s-sandbox-take-center-stage">Manatt Health AI Tracker, Q3 2026</a></p><p class="small"><b>Points condition 2 up:</b> no state requirement in force today; one from January 1, 2027.</p><p class="small"><b>Note:</b> Known before the first reading. Executive Order 14365 was signed on December 11, 2025.</p></div></li>
+    <li id="source-44" tabindex="-1"><b>44</b><div><p><a href="https://www.statnews.com/2026/12/16/epic-systems-lobbying-wisconsin-health-ai-sandbox/">Wisconsin: the dominant EHR vendor was an influential voice in drafting proposed state legislation on AI in healthcare, including a sandbox for pilots; the bills still need the legislature (reported by STAT, December 16, 2026)</a></p><p class="small">December 16, 2026 · United States · Also: <a href="https://www.wbay.com/2026/09/09/wisconsin-lawmakers-weigh-ai-regulation-healthcare/">WBAY, on the legislative study committee, September 9, 2026</a></p><p class="small"><b>Points condition 2 down:</b> a state route to rules on AI pilots; it would lower the score only if the bills require monitoring or independent evaluation, which is not known.</p><p class="small"><b>Points condition 10 up:</b> state legislators at work on AI in healthcare; the score looks at Congress and federal agencies, so no change.</p><p class="small"><b>Note:</b> The bill text was not read. To be weighed on January 4, 2027.</p></div></li>
+    <li id="source-45" tabindex="-1"><b>45</b><div><p><a href="https://www.ama-assn.org/press-center/ama-press-releases/ama-establishes-core-elements-healthcare-ai-regulatory-sandboxes">AMA issue brief sets six core elements for state regulatory sandboxes for health AI, among them continuous monitoring of clinical performance, independent evaluation and authority to intervene; it counts seven states with sandbox laws or frameworks (December 15, 2026)</a></p><p class="small">December 15, 2026 · United States</p><p class="small"><b>Points condition 2 down:</b> a template the largest physician association offers legislatures for 2027; a recommendation, not a rule, and sandbox laws are not duties for providers at large.</p><p class="small"><b>Note:</b> Professional policy rather than a requirement, like <a href="#source-9" aria-label="Source 9">[9]</a> and <a href="#source-10" aria-label="Source 10">[10]</a>. To be weighed on January 4, 2027.</p></div></li>
+   </ol>
+  </details>
+  <details><summary>3. Accreditors do not require it either<span>1 source</span></summary>
+   <ol>
+    <li id="source-22" tabindex="-1"><b>22</b><div><p><a href="https://healthsystemcio.com/2026/06/01/joint-commission-ai-certification/">The Joint Commission’s voluntary Responsible Use of AI certification (since June 1, 2026) covers monitoring; first system certified in July 2026</a></p><p class="small">June to July 2026 · United States · Also: <a href="https://njbiz.com/hackensack-meridian-health-ai-certification/">NJBIZ, first certified system</a></p><p class="small"><b>Points condition 3 up:</b> exists, voluntary, very few certified.</p><p class="small"><b>Note:</b> Known before the first reading.</p></div></li>
+   </ol>
+  </details>
+  <details><summary>4. Staff use AI tools that no one approved<span>1 source</span></summary>
+   <ol>
+    <li id="source-23" tabindex="-1"><b>23</b><div><p><a href="https://dhinsights.org/news/shadow-ai-is-governance-keeping-up-as-staff-adopt-their-own-tools">Survey of 500+ clinicians and administrators: 40% had encountered unauthorized AI tools, 17% had used them</a></p><p class="small">January 29, 2026 · United States</p><p class="small"><b>Points condition 4 up:</b> substantial, not yet widespread, unsanctioned use.</p><p class="small"><b>Note:</b> Known before the first reading. Wolters Kluwer survey, as reported by Digital Health Insights.</p></div></li>
+   </ol>
+  </details>
+  <details><summary>5. Problems with AI are not reported<span>5 sources</span></summary>
+   <ol>
+    <li id="source-5" tabindex="-1"><b>5</b><div><p><a href="https://api.fda.gov/device/event.json?search=report_number:%223021637148-2026-00012%22">FFRct analysis: 15 device reports of false negatives and wrongly accepted cases, found by the maker’s own review</a></p><p class="small">July 9, 2026 · United States</p><p class="small"><b>Points condition 5 down:</b> mandatory manufacturer reports exist for cleared AI devices.</p><p class="small"><b>Note:</b> No patient harm reported, so it does not meet criterion 1.</p></div></li>
+    <li id="source-7" tabindex="-1"><b>7</b><div><p><a href="https://api.fda.gov/device/event.json?search=report_number:%221931259-2026-00018%22">EHR sepsis service: delayed alerts during a third-party network outage</a></p><p class="small">July 11, 2026 · United States</p><p class="small"><b>Points condition 5 down:</b> reported through the FDA device channel.</p><p class="small"><b>Note:</b> No adverse events reported, so it does not meet criterion 1.</p></div></li>
+    <li id="source-24" tabindex="-1"><b>24</b><div><p><a href="https://www.chai.org/news/joint-commission-and-coalition-for-health-ai-chai-release-initial-guidance">AI event reporting is voluntary (Joint Commission and CHAI guidance, September 2025)</a></p><p class="small">September 2025 · United States</p><p class="small"><b>Points condition 5 up:</b> voluntary for tools outside FDA device rules.</p><p class="small"><b>Note:</b> Known before the first reading. Initial guidance from the Joint Commission and the Coalition for Health AI.</p></div></li>
+    <li id="source-30" tabindex="-1"><b>30</b><div><p><a href="https://www.cms.gov/files/document/clinical-si-roadmap.pdf">CMS clinical “super intelligence” roadmap: FDA and CMS to build post-market surveillance infrastructure with real-time real-world evidence; seeks national standards and federal preemption of state requirements</a></p><p class="small">November 13, 2026 · United States</p><p class="small"><b>Points condition 5 down:</b> a federal surveillance plan, no dates or binding force.</p><p class="small"><b>Points condition 1 down:</b> plan only.</p><p class="small"><b>Points condition 2 up:</b> preemption of state requirements would weaken state monitoring rules.</p><p class="small"><b>Note:</b> Weighed on December 7, 2026: no change.</p></div></li>
+    <li id="source-38" tabindex="-1"><b>38</b><div><p><a href="https://home.ecri.org/blogs/ecri-news/fda-awards-ecri-contract-to-monitor-real-world-performance-of-ai-enabled-medical-devices">FDA’s device center awards a patient safety organization a contract to build real-world performance monitoring of AI-enabled medical devices in US hospitals: a public tool to document performance, lab tests of selected devices, a clinical AI advisory group, 12 months of data on public dashboards; recruitment until March 2027 (organization’s release, December 3, 2026)</a></p><p class="small">December 3, 2026 · United States</p><p class="small"><b>Points condition 5 down:</b> a federally funded channel to document real-world performance of AI devices; not yet in use (recruiting to March 2027), voluntary, devices only.</p><p class="small"><b>Points condition 1 down:</b> US hospitals invited into a performance monitoring program; plan stage.</p><p class="small"><b>Note:</b> Known from the contractor’s release; no FDA notice found. Not an enforcement action, so it does not move condition 9. Once live, the program would be both a reporting channel (condition 5) and a possible witness. Weighed on December 7, 2026: no change.</p></div></li>
+   </ol>
+  </details>
+  <details><summary>6. Companies say little about how their AI works<span>2 sources</span></summary>
+   <ol>
+    <li id="source-8" tabindex="-1"><b>8</b><div><p><a href="https://www.federalregister.gov/d/2026-21943">HTI-5 final rule removes source attributes and risk management for predictive DSIs from certified EHRs (effective December 28, 2026)</a></p><p class="small">October 28, 2026 · United States</p><p class="small"><b>Points condition 6 up:</b> model documentation requirement ends on December 28, 2026.</p></div></li>
+    <li id="source-9" tabindex="-1"><b>9</b><div><p><a href="https://www.ama-assn.org/press-center/ama-press-releases/ama-artificial-intelligence-can-augment-physicians-don-t-call-it">AMA House of Delegates policy: vendors should disclose limitations and performance data; liability shared with the organization that requires the tool</a></p><p class="small">November 9, 2026 · United States</p><p class="small"><b>Points condition 6 down:</b> pressure for disclosure, no effect yet.</p></div></li>
+   </ol>
+  </details>
+  <details><summary>7. Lawsuits open the records<span>6 sources</span></summary>
+   <ol>
+    <li id="source-11" tabindex="-1"><b>11</b><div><p><a href="https://www.kpbs.org/news/health/2025/12/11/lawsuit-claims-sharp-healthcare-secretly-recorded-exam-room-conversations-without-patient-consent">Class action accuses a health system of using an ambient scribe without patients’ consent</a></p><p class="small">December 11, 2025 · United States</p><p class="small"><b>Points condition 7 up:</b> consent lawsuit, no harm claim.</p></div></li>
+    <li id="source-12" tabindex="-1"><b>12</b><div><p><a href="https://www.courtlistener.com/docket/73160401/case/">Federal lawsuit against a second health system over an ambient scribe; motions to dismiss pending</a></p><p class="small">November 3, 2026 · United States</p><p class="small"><b>Points condition 7 up:</b> consent lawsuit, no harm claim.</p></div></li>
+    <li id="source-13" tabindex="-1"><b>13</b><div><p><a href="https://www.courtlistener.com/docket/68006832/case/">Payer post-acute coverage algorithm lawsuit in discovery</a></p><p class="small">November 5, 2026 · United States</p><p class="small"><b>Points condition 7 up:</b> the discovery route works on an algorithm, but a payer’s, which does not count.</p><p class="small"><b>Note:</b> Payers’ algorithms do not count as cases. Listed only because it shows how a lawsuit can open an algorithm’s records, which is what would raise condition 7.</p></div></li>
+    <li id="source-29" tabindex="-1"><b>29</b><div><p><a href="https://www.classaction.org/news/allegheny-health-network-highmark-health-used-ai-documentation-tool-without-consent-class-action-suit-claims">Third class action over an ambient scribe allegedly used without consent, the first outside California (Pennsylvania); it also alleges that recordings train the vendor’s models</a></p><p class="small">November 3, 2026 · United States</p><p class="small"><b>Points condition 7 up:</b> a lawsuit over consent, with no claim of harm: not enough to move the score.</p><p class="small"><b>Note:</b> Lawsuits over consent like this one were already counted when condition 7 was first scored.</p></div></li>
+    <li id="source-34" tabindex="-1"><b>34</b><div><p><a href="https://www.courtlistener.com/docket/75151896/case/">Fourth class action over an ambient scribe allegedly used without consent: the first in a federal court outside California and the first over pediatric visits (Ohio); it also alleges that recordings trained the vendor’s AI; the hospital’s response, due on December 15, 2026, was postponed</a></p><p class="small">November 20, 2026 · United States</p><p class="small"><b>Points condition 7 up:</b> a lawsuit over consent, with no claim of harm: not enough to move the score, however many there are.</p><p class="small"><b>Note:</b> Harm limited to consent and privacy does not count, so this is not an alert.</p></div></li>
+    <li id="source-47" tabindex="-1"><b>47</b><div><p><a href="https://www.reuters.com/investigations/ai-enters-operating-room-reports-arise-botched-surgeries-misidentified-body-2026-02-09/">Lawsuits over an AI-enhanced sinus surgery navigation system: a Reuters investigation counted FDA reports of at least 10 injured patients from late 2021 to November 2025, and two suits in Texas allege that the system contributed to injuries that ended in strokes; the companies deny it (February 9, 2026)</a></p><p class="small">February 9, 2026 · United States · Also: <a href="https://futurism.com/health-medicine/ai-surgery-tool-injuring-patients-lawsuits">Futurism</a>; <a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/adding-ai-to-sinus-surgery-system-saw-malfunctions-rocket-from-eight-to-100-incidents-according-to-new-investigation-skull-puncturing-errors-are-the-stuff-of-nightmares">Tom’s Hardware</a>; <a href="https://incidentdatabase.ai/entities/acclarent-trudi-navigation-system/">AI Incident Database</a></p><p class="small"><b>Points condition 7 up:</b> harm lawsuits over AI used in care; no sign that discovery is under way.</p><p class="small"><b>Note:</b> Added on December 22, 2026. It is older than Kelsey, but it bears on condition 7. Read through secondary reports of the Reuters investigation. Criterion 3 is not met: the lawsuits and the device reports are allegations, FDA device reports are not meant to determine cause, and no authority has attributed the harm to the AI. Both suits were ongoing in those reports; no docket and no sign of discovery were found, so condition 7 stays at 0.5.</p></div></li>
+   </ol>
+  </details>
+  <details><summary>8. Safety investigators take up cases<span>3 sources</span></summary>
+   <ol>
+    <li id="source-17" tabindex="-1"><b>17</b><div><p><a href="https://www.medtechdive.com/news/uk-backs-continuous-oversight-of-ai-medical-devices/832413/">UK regulator adopts continuous lifetime oversight of AI medical devices</a></p><p class="small">October 6, 2026 · United Kingdom</p><p class="small"><b>Points condition 8 up:</b> a regulator in a country whose cases can reach US news is building its capacity to watch devices in use.</p></div></li>
+    <li id="source-19" tabindex="-1"><b>19</b><div><p><a href="https://www.hssib.org.uk/patient-safety-investigations/the-use-of-ambient-voice-technology-in-hospitals/">HSSIB, England’s safety investigators: investigation of ambient voice technology in hospitals, notified August 6, 2026; no publication yet, report expected in summer 2027</a></p><p class="small">November 16, 2026 · United Kingdom · Also: <a href="https://biotalk.twobirds.com/post/102nh3r/ai-scribes-in-the-nhs-from-compliance-questions-to-formal-investigation">Bird &amp; Bird, on the investigation</a></p><p class="small"><b>Points condition 8 up:</b> an investigation of potential AI harm in a country whose cases can reach US news, without a specific incident behind it.</p><p class="small"><b>Note:</b> Status last checked on December 7, 2026. The page cites stakeholders’ potential safety issues but no specific incident or quantified harm.</p></div></li>
+    <li id="source-37" tabindex="-1"><b>37</b><div><p><a href="https://www.franceinfo.fr/enquetes-franceinfo/enquete-des-melanomes-pris-pour-des-grains-de-beaute-benins-les-failles-du-depistage-cutane-en-pharmacie_8303397.html">France: the medicines and devices regulator served formal notice on the maker of an AI skin cancer screening tool used in about 1,240 pharmacies, because the software lacked a conformant CE marking; three false-negative reports (skin cancers called benign) reached the authorities in 12 months (Radio France investigation, November 30, 2026)</a></p><p class="small">November 30, 2026 · France</p><p class="small"><b>Points condition 8 up:</b> a regulator’s investigation of a clinical AI device after harm reports, but outside the US and about its certification, not about the AI’s role in the harm.</p><p class="small"><b>Points condition 1 up:</b> problems surfaced through patient complaints and a professional body’s alert, not through performance monitoring.</p><p class="small"><b>Points condition 3 up:</b> a cancer screening AI sold for three years as a self-certified low-risk device.</p><p class="small"><b>Also watched, “AI leaves a trace that can be read later”:</b> the false reassurance sits in written reports the patients kept.</p><p class="small"><b>Note:</b> Not an alert, because information is missing. Criterion 1: serious harm is not established in a case in which the AI was active. The serious case, an aggressive melanoma, was screened in late May 2026, after the company and the regulator say the AI’s medical functions were switched off (February 21, 2026). The case screened in August 2025 was an early, superficial cancer removed within weeks. The third (screened in September 2023) has no outcome reported. Criterion 3: the regulator investigated after a professional body’s alert about false reassurance and delayed cancer diagnoses, but its stated finding is that the CE marking did not conform, not that the AI caused or contributed to harm. The company attributes the errors to dermatologists who, it says, never saw the AI score. To be looked at again if the regulator publishes findings on the AI’s role, if a case screened while the AI was active turns out to be serious, or if the score proves to have changed what the pharmacist did.</p></div></li>
+   </ol>
+  </details>
+  <details><summary>9. Attorneys general and agencies step in<span>1 source</span></summary>
+   <ol>
+    <li id="source-25" tabindex="-1"><b>25</b><div><p><a href="https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-reaches-settlement-first-its-kind-healthcare-generative-ai-investigation">Texas Attorney General settlement with a clinical generative AI vendor (2024); FTC inquiry into AI companion chatbots (2025)</a></p><p class="small">Sep 2024 and Sep 2025 · United States · Also: <a href="https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-launches-inquiry-ai-chatbots-acting-companions">FTC press release, September 11, 2025</a></p><p class="small"><b>Points condition 9 up:</b> isolated actions.</p><p class="small"><b>Note:</b> Known before the first reading.</p></div></li>
+   </ol>
+  </details>
+  <details><summary>10. Lawmakers are looking for answers<span>2 sources</span></summary>
+   <ol>
+    <li id="source-14" tabindex="-1"><b>14</b><div><p><a href="https://www.aacom.org/news-reports/news/2026/11/02/senate-help-committee-chairman-releases-draft-legislation-on-ai-in-healthcare">Senate HELP chair’s draft bill on health AI, open for comment until December 1, 2026</a></p><p class="small">October 2026 · United States · Also: <a href="https://www.akingump.com/en/insights/ai-law-and-regulation-tracker/sen-cassidy-unveils-patient-ai-act-discussion-draft-on-health-care-ai">Akin Gump summary</a></p><p class="small"><b>Points condition 10 up:</b> a committee legislating on health AI.</p><p class="small"><b>Note:</b> Discussion draft of the PATIENT AI Act, released October 29, 2026; feedback requested by December 1, 2026.</p></div></li>
+    <li id="source-15" tabindex="-1"><b>15</b><div><p><a href="https://www.statnews.com/2026/11/03/midterm-elections-what-democratic-control-senate-means-healthcare/">Midterm elections: new congressional majorities from January 2027, new chairs of the Senate’s health and finance committees</a></p><p class="small">November 3, 2026 · United States</p><p class="small"><b>Points condition 10 up:</b> new chairs from January 2027.</p><p class="small"><b>Note:</b> The new Congress starts in January 2027.</p></div></li>
+   </ol>
+  </details>
+  <details><summary>Also watched: AI is already widely used in care<span>3 sources</span></summary>
+   <ol>
+    <li id="source-18" tabindex="-1"><b>18</b><div><p><a href="https://pubmed.ncbi.nlm.nih.gov/42922608/">Pragmatic trial of an EHR-integrated generative AI chart summary: use fell by half; concerns mostly about inaccuracies</a></p><p class="small">August 31, 2026 · United States</p><p class="small"><b>Also watched, “AI is already widely used in care”:</b> generative AI in routine care.</p><p class="small"><b>Also watched, “AI leaves a trace that can be read later”:</b> AI-written text in the record.</p></div></li>
+    <li id="source-26" tabindex="-1"><b>26</b><div><p><a href="https://www.ama-assn.org/system/files/physician-ai-sentiment-report.pdf">72% of US physicians use at least one AI tool in practice (AMA, 2026)</a></p><p class="small">March 2026 · United States</p><p class="small"><b>Also watched, “AI is already widely used in care”:</b> massive use.</p><p class="small"><b>Note:</b> Known before the first reading. AMA 2026 Physician Survey on Augmented Intelligence, fielded January to February 2026.</p></div></li>
+    <li id="source-31" tabindex="-1"><b>31</b><div><p><a href="https://news.gallup.com/poll/716261/patient-comfort-depends-provider-involvement.aspx">Gallup and West Health survey: patients’ comfort with AI in diagnosis or treatment depends on a clinician being able to review or override it; a separate non-probability survey of primary care physicians reports 89% using AI at work and 20% with formal training</a></p><p class="small">November 9, 2026 · United States</p><p class="small"><b>Also watched, “AI is already widely used in care”:</b> 89% of surveyed primary care physicians use AI at work; non-probability sample, does not show generative AI or agents in daily care.</p><p class="small"><b>Points condition 4 up:</b> high use with little formal training; the survey does not say whether the tools are approved.</p><p class="small"><b>Note:</b> A survey, not a case. Weighed on December 7, 2026: no change.</p></div></li>
+   </ol>
+  </details>
+  <details><summary>Also watched: AI leaves a trace that can be read later<span>3 sources</span></summary>
+   <ol>
+    <li id="source-27" tabindex="-1"><b>27</b><div><p><a href="https://www.auditor.on.ca/en/content/specialreports/specialreports/en26/2026_AI_EN.pdf">Ontario audit with simulated visits: 12 of 20 approved AI scribes recorded a different drug</a></p><p class="small">2026 · Canada</p><p class="small"><b>Also watched, “AI leaves a trace that can be read later”:</b> AI-written errors are readable.</p><p class="small"><b>Points condition 8 up:</b> an official audit outside the US, without harm cases.</p><p class="small"><b>Note:</b> Known before the first reading. Office of the Auditor General of Ontario, Use of Artificial Intelligence in the Ontario Government, p. 23: evaluators found that notes from 12 of 20 approved AI scribe systems captured a different drug than the one prescribed.</p></div></li>
+    <li id="source-39" tabindex="-1"><b>39</b><div><p><a href="https://pubmed.ncbi.nlm.nih.gov/43138379/">Qualitative study of 89 online discussion threads (2023 to 2025) on the work clinicians do to check and correct notes written by ambient AI scribes, which it calls a “cleanup tax” (PLoS One, December 4, 2026)</a></p><p class="small">December 4, 2026 · International</p><p class="small"><b>Also watched, “AI leaves a trace that can be read later”:</b> errors in AI-written notes are visible enough that clinicians describe correcting them; qualitative, no prevalence.</p><p class="small"><b>Note:</b> A study, not a case; the authors are in the UK and the posts’ countries are not reported.</p></div></li>
+    <li id="source-46" tabindex="-1"><b>46</b><div><p><a href="https://pubmed.ncbi.nlm.nih.gov/43184028/">Norway: in five weeks of routine use of a commercial ambient scribe in oncology, psychiatry, ENT and orthopedic clinics at one hospital, 11.8% of clinicians’ evaluation forms (42 of 355) reported at least one major error; 45% of errors arose in speech recognition alone and 33% in the language model’s draft; no potential harm was graded severe (NEJM AI case study, December 14, 2026)</a></p><p class="small">December 14, 2026 · Norway</p><p class="small"><b>Also watched, “AI leaves a trace that can be read later”:</b> errors of a deployed scribe measured in routine care, not in simulated visits, and traced to their stage (speech recognition or the model’s draft).</p><p class="small"><b>Points condition 1 down:</b> weak and abroad: one hospital evaluating its own deployed scribe; self-reported forms with 61% returned.</p><p class="small"><b>Note:</b> Not an alert: no patient was seriously harmed, so it does not meet criterion 1. Potential harm was graded low or moderate in 88% of forms, considerable in 3 forms, and severe in none. To be weighed on January 4, 2027.</p></div></li>
+   </ol>
+  </details>
+  <details><summary>Also watched: The public is not yet paying attention<span>5 sources</span></summary>
+   <ol>
+    <li id="source-16" tabindex="-1"><b>16</b><div><p><a href="https://www.pewresearch.org/wp-content/uploads/sites/20/2026/10/PS_2026.10.29_AI-impact-healthcare_report.pdf">Pew survey: most US adults uncomfortable with AI diagnosing or treating them</a></p><p class="small">October 29, 2026 · United States</p><p class="small"><b>Also watched, “The public is not yet paying attention”:</b> attention exists but is episodic.</p></div></li>
+    <li id="source-28" tabindex="-1"><b>28</b><div><p>Monthly count: no article about harm from AI, dated in the period searched, among the search results from nine US national outlets</p><p class="small">November 16, 2026 · United States</p><p class="small"><b>Also watched, “The public is not yet paying attention”:</b> count 0; the query does not filter by date and returned older pieces.</p><p class="small"><b>Note:</b> Kelsey’s own monthly count across nine US national outlets, so there is no link. A measure, not a case.</p></div></li>
+    <li id="source-40" tabindex="-1"><b>40</b><div><p>Monthly count: no article about harm from AI, dated December 3 to 7, 2026, among the search results from nine US national outlets</p><p class="small">December 7, 2026 · United States</p><p class="small"><b>Also watched, “The public is not yet paying attention”:</b> count 0 in a four-day window; the latest pieces were dated November 17 and 23 (a physician’s essay on an AI notetaker, and liability for doctors who disagree with AI), neither a harm case.</p><p class="small"><b>Note:</b> Kelsey’s own monthly count across nine US national outlets, so there is no link. A measure, not a case.</p></div></li>
+    <li id="source-48" tabindex="-1"><b>48</b><div><p><a href="https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns">US nurses push back on AI tools in their hospitals: in Florida, an AI scheduling tool reportedly assigned up to 15 patients per nurse; a union survey of more than 250 nurses reports understaffing and more risk to patients; in California, nurses picketed against a chart-summary tool and an ambient listening tool (The Guardian, December 22, 2026)</a></p><p class="small">December 22, 2026 · United States</p><p class="small"><b>Also watched, “The public is not yet paying attention”:</b> national coverage of clinicians contesting AI deployed in hospitals, in the same week as a large strike.</p><p class="small"><b>Note:</b> Not an alert: no identifiable patient with serious harm and no finding by an authority. The scheduling tool is operational, so criterion 2 is doubtful, and no harm is alleged for the California tools.</p></div></li>
+    <li id="source-49" tabindex="-1"><b>49</b><div><p><a href="https://abc7.com/post/ap-us-kaiser-nurses-strike/20186956/">The union that represents about 25,000 Kaiser Permanente nurses in California held a 48-hour strike over AI (December 21 to 23, 2026): it asks for data protection, limits on nurses’ liability when AI harms patients, and the right to refuse AI that nurses consider unsafe; it calls the clinical AI untested and unregulated, and Kaiser says AI does not replace clinical judgment (AP and CBS Bay Area)</a></p><p class="small">December 21, 2026 · United States</p><p class="small"><b>Also watched, “The public is not yet paying attention”:</b> a large strike over clinical AI with national wire coverage.</p><p class="small"><b>Note:</b> Not an alert: no patient harm case. The demands treat the risk as a problem of clinical AI in general, but there is no case to assess.</p></div></li>
+   </ol>
+  </details>
+  <details><summary>Read and set aside<span>2 sources</span></summary>
+   <ol>
+    <li id="source-33" tabindex="-1"><b>33</b><div><p><a href="https://home.ecri.org/blogs/ecri-news/ecri-s-president-calls-for-safety-focused-approach-to-adoption-of-physical-ai-at-hlth-futurist-ai-summit">Patient safety organization’s president calls for continuous post-market surveillance, performance transparency and human oversight with intervention protocols for physical AI (robots and autonomous devices)</a></p><p class="small">November 18, 2026 · United States</p><p class="small"><b>Note:</b> A speech, with no rule, case, or commitment behind it, so it bears on no condition.</p></div></li>
+    <li id="source-36" tabindex="-1"><b>36</b><div><p><a href="https://uk.news.yahoo.com/coroners-eleven-deaths-glitches-nhs-210000267.html">Coroners linked 11 deaths to concerns about the triage software used by NHS 111 and 999 call handlers and issued prevention-of-future-deaths reports (Health Service Journal, reported July 15, 2019)</a></p><p class="small">July 15, 2019 · United Kingdom</p><p class="small"><b>Note:</b> Not counted. The reports date from 2019, and the software guides call handlers through scripted questions; no source found describes it as AI, so criterion 2 is not shown. Open question: whether decision software without AI should count.</p></div></li>
+   </ol>
+  </details>
+ </div>
+ <p class="say">Think a score is wrong, or that a source is missing? <a href="https://github.com/project-kelsey/kelsey">Say so on GitHub</a>, with a source if you can. Please leave out anything that could identify a patient.</p>
+ <p>To work with the data, download the <a href="https://github.com/project-kelsey/kelsey/blob/HEAD/data/scores.csv">scores</a>, the <a href="https://github.com/project-kelsey/kelsey/blob/HEAD/data/readings.csv">readings</a>, the <a href="https://github.com/project-kelsey/kelsey/blob/HEAD/data/sources.csv">sources</a>, or <a href="https://github.com/project-kelsey/kelsey/blob/HEAD/data/kelsey.json">everything in one file</a>.</p>
+</div></section>
+</main>
+
+<footer class="band grey end"><div class="wrap">
+ <p class="small">© 2026 Camilo Erazo. The original text, the scores, and the compiled data on this page are licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, and the code under the <a href="https://github.com/project-kelsey/kelsey/blob/HEAD/LICENSE-CODE">MIT License</a>. Linked sources belong to their owners and are not covered.</p>
+</div></footer>
+
+<script>
+{
+ /* A link to a source opens the group that holds it. */
+ const show = () => {
+  const li = location.hash.startsWith('#source-') && document.getElementById(location.hash.slice(1));
+  if (!li) return;
+  li.closest('details').open = true;
+  li.scrollIntoView({block: 'center'});
+  li.focus({preventScroll: true});
+ };
+ addEventListener('hashchange', show);
+ document.addEventListener('click', e => { const a = e.target.closest('a[href^="#source-"]'); if (a && a.hash === location.hash) show(); });
+ show();
+
+ /* The map: safeguards across, witnesses up, lines of equal estimate. */
+ const M = {"h": 0.7917, "w": 0.5625, "floor": 7.5, "ceiling": 70.0, "months": 24, "estimate": "35", "safeguard": [0.0417, "1.5"], "witness": [0.0625, "3"]};
+ const el = document.getElementById('map'), F = M.floor, C = M.ceiling;
+ const scaled = p => 100 * (1 - Math.pow(1 - p / 100, M.months / 24));
+ const product = p => ((1 - Math.pow(1 - p / 100, 24 / M.months)) * 100 - F) / (C - F);
+ const draw = () => {
+  const W = el.clientWidth, H = el.clientHeight, ml = 50, mr = 10, mt = 10, mb = 48, pw = W - ml - mr, ph = H - mt - mb;
+  if (pw < 120) return;
+  const x = h => +(ml + h * pw).toFixed(1), y = w => +(mt + (1 - w) * ph).toFixed(1), n = 24, s = [];
+  const text = (tx, ty, words, more = '') => s.push('<text x="' + tx + '" y="' + ty + '" ' + more + '>' + words + '</text>');
+  for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) {
+   const p = scaled(F + (C - F) * (i + .5) / n * (j + .5) / n);
+   const l = Math.round(x(i / n)), r = Math.round(x((i + 1) / n)), t = Math.round(y((j + 1) / n)), b = Math.round(y(j / n));
+   s.push('<rect x="' + l + '" y="' + t + '" width="' + (r - l) + '" height="' + (b - t) + '" shape-rendering="crispEdges" fill="var(--ink)" fill-opacity="' + (.02 + .3 * p / 100).toFixed(3) + '"/>');
+  }
+  for (const t of [0, .5, 1]) { text(x(t), mt + ph + 19, t, 'text-anchor="middle"'); text(ml - 8, y(t) + 5, t, 'text-anchor="end"'); }
+  for (const L of [20, 30, 40, 50, 60]) {
+   const k = product(L);
+   if (!(k > 0 && k < 1)) continue;
+   const pts = [];
+   for (let q = 0; q <= 48; q++) { const h = k + (1 - k) * q / 48; pts.push(x(h) + ',' + y(k / h)); }
+   s.push('<polyline points="' + pts.join(' ') + '" fill="none" stroke="var(--ink)" stroke-width="1.2" stroke-opacity=".7"/>');
+   text(x(1) - 5, y(k) - 5, L + '%', 'text-anchor="end"');
+  }
+  text(x(.03), y(.3), 'Hospitals watch their AI', 'font-weight="600"');
+  text(x(.98), y(.05), 'Harm that no one outside sees', 'text-anchor="end" font-weight="600"');
+  text(x(.98), y(.95), 'No one inside watches, many outside do', 'text-anchor="end" font-weight="600"');
+  text(ml + pw / 2, H - 6, 'How weak the safeguards are', 'text-anchor="middle"');
+  s.push('<text transform="translate(15 ' + (mt + ph / 2) + ') rotate(-90)" text-anchor="middle">How many outside witnesses are at work</text>');
+  const px = x(M.h), py = y(M.w), up = y(Math.min(1, M.w + M.witness[0])), rt = x(Math.min(1, M.h + M.safeguard[0]));
+  const open = (cx, cy) => s.push('<line x1="' + px + '" y1="' + py + '" x2="' + cx + '" y2="' + cy + '" stroke="var(--ink)"/><circle cx="' + cx + '" cy="' + cy + '" r="5" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5"/>');
+  open(px, up); open(rt, py);
+  text(px + 9, up + 4, '+' + M.witness[1]); text(rt, py + 22, '+' + M.safeguard[1], 'text-anchor="middle"');
+  s.push('<circle cx="' + px + '" cy="' + py + '" r="9" fill="var(--yel)" stroke="#121212" stroke-width="2"/>');
+  text(px - 15, py - 2, 'Today', 'text-anchor="end" font-weight="700"'); text(px - 15, py + 15, M.estimate + '%', 'text-anchor="end" font-weight="700"');
+  el.innerHTML = '<svg viewBox="0 0 ' + W + ' ' + H + '" aria-hidden="true">' + s.join('') + '</svg>';
+ };
+ const watch = new ResizeObserver(draw);
+ watch.observe(el);
+}
+</script>
+</body>
+</html>
