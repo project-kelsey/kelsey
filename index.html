@@ -58,6 +58,7 @@ ul{list-style:none;margin:0;padding:0}
 .cond h3{margin-bottom:6px}
 .cond li{padding:12px 0;border-top:1px solid var(--line);font-size:16px;line-height:1.35}
 .cond h3+ul li:first-child{border-top-color:var(--ink)}
+.flag{font-size:14px;color:var(--mute);white-space:nowrap}
 .lvl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px;margin-top:8px;max-width:220px}
 .lvl i{height:9px;background:var(--plane)}
 .lvl i.on{background:var(--yel);box-shadow:inset 0 0 0 1.5px #121212}
@@ -103,6 +104,10 @@ blockquote footer{font-size:16px;line-height:1.5;margin-top:12px;opacity:.85}
 
 .go{display:inline-block;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;padding:13px 22px;margin-top:26px}
 .go:hover{text-decoration:underline}
+.ways{display:flex;flex-wrap:wrap;gap:0 clamp(24px,3.4vw,48px)}
+.ways div{flex:1 1 230px}
+.ways .small{margin-top:10px}
+ul+p{margin-top:16px}
 .end{font-size:16px;padding-block:32px}
 .end .wrap{display:flex;justify-content:space-between;gap:14px 40px;flex-wrap:wrap}
 .end p+p{margin:0}
@@ -159,7 +164,7 @@ blockquote footer{font-size:16px;line-height:1.5;margin-top:12px;opacity:.85}
     <div>
      <h3>Is anyone checking from the inside?</h3>
      <ul data-l="cond">
-      <li data-n="4">Hospitals do not keep watch over the AI they use</li>
+      <li data-n="4">Hospitals do not keep watch over the AI they use <a class="flag" href="#unsettled">Under review</a></li>
       <li data-n="3">States do not require them to</li>
       <li data-n="3">Accreditors do not require it either</li>
       <li data-n="3">Staff use AI tools that no one approved</li>
@@ -202,15 +207,46 @@ blockquote footer{font-size:16px;line-height:1.5;margin-top:12px;opacity:.85}
  <div class="ask story">
   <h2>Who is watching?</h2>
   <div>
-   <p><a href="https://doi.org/10.3390/healthcare14142052">A July 2026 review of the research</a> found little direct evidence of AI being followed while patients are treated with it. There is not much detail on the intensity of their efforts, but these are some of the actors looking into this space.</p>
+   <p><a href="https://doi.org/10.3390/healthcare14142052">A July 2026 review of the research</a> found little direct evidence of AI being followed while patients are treated with it. These are some of the actors looking into this space, though there is not much detail on the intensity of their efforts.</p>
    <ul class="watch">
     <li><h3>US hospitals</h3>In 2024, <a href="https://www.healthit.gov/sites/default/files/2025-09/hospital-trends-use-evaluation-and-governance-predictive-ai-2023-2024.pdf">79% of those using predictive AI</a> said they evaluate or monitor it after launch. For all or most of their models, 58% did.</li>
     <li><h3>Accreditors</h3>Since June 2026, the Joint Commission offers hospitals <a href="https://healthsystemcio.com/2026/06/01/joint-commission-ai-certification/">a certification that covers monitoring</a>. It is voluntary.</li>
     <li><h3>The FDA</h3><a href="https://home.ecri.org/blogs/ecri-news/fda-awards-ecri-contract-to-monitor-real-world-performance-of-ai-enabled-medical-devices">A patient safety organization says</a> the FDA has hired it to track how AI devices perform in US hospitals.</li>
-    <li><h3>California</h3>From January 1, 2027, <a href="https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB503">a state law</a> will require healthcare providers to monitor some clinical AI for bias.</li>
+    <li><h3>California</h3>From January 1, 2027, <a href="https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB503">a state law</a> requires healthcare providers to monitor some clinical AI for bias.</li>
     <li><h3>England’s safety investigators</h3>They are studying AI that writes clinical notes and <a href="https://www.hssib.org.uk/patient-safety-investigations/the-use-of-ambient-voice-technology-in-hospitals/">want to hear from patients and staff</a>. The report is expected in summer 2027.</li>
     <li><h3>US courts</h3>Two lawsuits in Texas allege that <a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/adding-ai-to-sinus-surgery-system-saw-malfunctions-rocket-from-eight-to-100-incidents-according-to-new-investigation-skull-puncturing-errors-are-the-stuff-of-nightmares">an AI-enhanced surgical system</a> contributed to injuries that ended in strokes. The companies deny it.</li>
    </ul>
+  </div>
+ </div>
+
+ <div class="ask story" id="unsettled">
+  <h2>What is still unsettled?</h2>
+  <div>
+   <p>Some of the evidence behind this forecast contradicts itself, and some of it is still too early to count. This is where things stood on December 28, 2026.</p>
+   <ul class="watch">
+    <li><h3>Do hospitals watch their AI?</h3>Kelsey says they do not, and gives that condition its highest score. Yet <a href="https://www.healthit.gov/sites/default/files/2025-09/hospital-trends-use-evaluation-and-governance-predictive-ai-2023-2024.pdf">79% of those using predictive AI</a> told a 2024 survey that they evaluate or monitor it. The answers are self-reported and leave out generative AI. The score is due for review on January 4, 2027; one step down would lower the estimate by about 1.5 points.</li>
+    <li><h3>Two rules pull in opposite directions</h3><a href="https://www.federalregister.gov/d/2026-21943">A federal rule</a>, in effect from December 28, 2026, ends the requirement to document the predictive tools in certified electronic health records. <a href="https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB503">A California law</a>, in effect from January 1, 2027, requires providers to monitor some clinical AI. The first could raise the estimate; the second could lower it.</li>
+    <li><h3>Reports of harm without a verdict</h3>There are reports of injuries, and lawsuits over two strokes. No authority has concluded that the AI was the cause, so Kelsey counts no alerts so far. That does not mean that no one has been harmed.</li>
+    <li><h3>The formula may change</h3>Every condition counts the same within its group. That is a choice, and nothing shows yet that it is the right one. The weights are due for review in January 2027, so the estimate may move without any new fact.</li>
+   </ul>
+  </div>
+ </div>
+
+ <div class="ask story" id="help">
+  <h2>Help me get this right</h2>
+  <div>
+   <p>Kelsey is one person’s project. It will get better when people who know more than I do about medicine, law, safety, or forecasting show me what it gets wrong. Disagreement is welcome.</p>
+   <ul class="watch">
+    <li><h3>Point to a case</h3>A public report, ruling, or study about a patient harmed by AI used in care. If you are not sure that it counts, send it anyway.</li>
+    <li><h3>Challenge a score</h3>Pick one of the ten conditions, say what its score should be, and link to the evidence.</li>
+    <li><h3>Question the method</h3>The ten conditions, their equal weight, the two extremes. Say what you would change, and what it would do to the estimate.</li>
+    <li><h3>Say what is missing</h3>A safeguard, a law, or a place where this looks different, Latin America included.</li>
+   </ul>
+   <p><b>What to send.</b> The part of the page you mean, what you would change, and a public link that supports it. Please send only public information, and nothing that could identify a patient.</p>
+   <p><b>What happens next.</b> I read every message. When one changes a score, a source, or the text, the change goes on a public list, with your name if you want it there.</p>
+   <div class="ways">
+    <div><a class="go" href="https://github.com/project-kelsey/kelsey/issues">Discuss it on GitHub</a><p class="small">In public. Needs a free account.</p></div>
+   </div>
   </div>
  </div>
 </div></section>
@@ -224,6 +260,8 @@ blockquote footer{font-size:16px;line-height:1.5;margin-top:12px;opacity:.85}
    <p>It also reflects an intuition: “artifacts” like this one will carry opinions and concerns like mine better, and will help me reach colleagues who want to explore this question and its consequences.</p>
    <p>I am also sure that any major event in this field will be enormously influential in Latin America, where I work from: in how healthcare systems understand the risk of AI, in the regulatory processes that vendors go through, and in what hospitals themselves do. That, too, is one of my motivations.</p>
    <p>Of course, it is also a way to go deeper into the modern tools for building software with AI, and to understand the assumptions and mechanics behind predictive methods and tools; that includes the ones used on popular prediction and online betting platforms, an emerging phenomenon of this decade. And it is an opportunity to put my own thinking, concerns, and intuitions on this topic to the test, and to open them to public improvement.</p>
+   <p>It is also a humble attempt, and I stress humble, to understand, in the middle of such dynamic and changing times, complex concepts like risk, the probability of one-time events, and windows of opportunity that exist only once.</p>
+   <p>And a very personal note: this is my way of trying to hold a crumb of control over phenomena that seem entirely uncontrollable, and of questioning the notion that we have no choice but to watch passively as AI eats the world.</p>
    <p>The content is open and publicly available on <a href="https://github.com/project-kelsey/kelsey">GitHub</a>, and that is the best place to discuss it. It is built on publicly available information; it does not use in any way closed data or privileged information that I have had, or may have, access to during the experiment.</p>
    <p>Everything on this page is open to discussion and improvement. If that exchange changes the way I think about this problem or understand it, or if my approach is surpassed by tools that are better, more powerful, or built on better data, I may very well retire this page while leaving a public record of its latest iteration.</p>
    <p>This effort resonates with what others have been thinking, writing, and doing for many years. In 2018, the radiologist Lauren Oakden-Rayner asked whether medicine was racing toward <a href="https://laurenoakdenrayner.com/2018/07/11/medical-ai-safety-we-have-a-problem/">an AI event on the scale of thalidomide</a>. In December 2026, Noubar Afeyan, co-founder of Moderna, turned to <a href="https://www.washingtonpost.com/opinions/2026/12/17/want-regulate-ai-look-history-medicine/">the history of medicine</a> for lessons on how to regulate AI.</p>

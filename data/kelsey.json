@@ -1,4 +1,6 @@
 {
+ "question": "The chance that, by December 31, 2028, a serious case of patient harm linked to AI makes national news in the United States, is investigated by an authority, and forces institutions to respond.",
+ "how_to_read_it": "The estimate is a percentage for one public case. It is not the share of patients harmed by AI, and no alerts does not mean that no one has been harmed.",
  "forecast_start": "2026-11-10",
  "forecast_end": "2028-12-31",
  "extremes": {
