@@ -1,6 +1,6 @@
 # Kelsey
 
-A standing forecast of one question: will clinical AI have its *thalidomide moment* by December 2028? That means a single case of serious harm to a patient, publicly attributed to AI used in care, that becomes a national story in the United States and moves institutions to act.
+A standing forecast of one question: will clinical AI have its *thalidomide moment* by December 2028? That means one serious case of patient harm linked to AI that makes national news in the United States, is investigated by an authority, and forces institutions to respond.
 
 It is built only from public sources, and every score, source, and formula is shown.
 
@@ -35,7 +35,7 @@ To question a score or suggest a source, open an [issue](https://github.com/proj
 
 ## Author
 
-Camilo Erazo makes Kelsey. The method, the scores, and the sources are open for anyone to check.
+Camilo Erazo makes Kelsey, with extensive use of AI; the front page says [who did what](https://project-kelsey.github.io/kelsey/#ai). The method, the scores, and the sources are open for anyone to check.
 
 ## Name
 
