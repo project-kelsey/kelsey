@@ -12,7 +12,7 @@
   ]
  },
  "estimate": {
-  "date": "2026-12-24",
+  "date": "2026-12-28",
   "estimate": 35.3,
   "low": 29.5,
   "high": 41.2,
@@ -150,6 +150,16 @@
    "low": 29.5,
    "high": 41.2,
    "changes": []
+  },
+  {
+   "number": 14,
+   "date": "2026-12-28",
+   "safeguards": 0.792,
+   "witnesses": 0.562,
+   "estimate": 35.3,
+   "low": 29.5,
+   "high": 41.2,
+   "changes": []
   }
  ],
  "conditions": [
@@ -250,7 +260,7 @@
    "score": 0.75,
    "score_0_means": "Model documentation available to deployers",
    "score_1_means": "No model documentation",
-   "why": "Certified EHRs must still document predictive tools until December 28, 2026; elsewhere, documentation is thin.",
+   "why": "Certified electronic health records had to document predictive tools until December 28, 2026, when a federal rule, HTI-5 [8], ended that requirement. Elsewhere, documentation is thin. The score has not moved yet: it is due for review on January 4, 2027.",
    "sources": [
     2,
     8,
@@ -1901,6 +1911,33 @@
     null
    ],
    "note": "Not an alert: no patient harm case. The demands treat the risk as a problem of clinical AI in general, but there is no case to assess."
+  },
+  {
+   "number": 50,
+   "code": "gr13-01",
+   "date": "December 23, 2026",
+   "country": "United States",
+   "title": "Scoping review of 15 studies of AI scribes in real clinical use: three are randomized trials, none evaluates nurses, and none evaluates the tools for longer than 12 months (Applied Clinical Informatics, published online December 23, 2026)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43234021/",
+   "more": [],
+   "bears_on": [
+    {
+     "condition": 1,
+     "code": "A1/Z2",
+     "name": "Hospitals do not keep watch over the AI they use",
+     "points": "up",
+     "note": "weak: there is no long-term evidence on tools already deployed at scale; it measures research, not what hospitals do to watch their own tools"
+    }
+   ],
+   "criteria": [
+    false,
+    true,
+    false,
+    null,
+    null,
+    null
+   ],
+   "note": "Not an alert: a literature review, with no patient harm case and no error figures of its own. Read in abstract only. To be weighed on January 4, 2027."
   }
  ]
 }
