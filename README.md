@@ -31,7 +31,7 @@ Kelsey began on November 16, 2026, and finished its trial period on December 17,
 
 ## Discuss it
 
-To question a score or suggest a source, open an [issue](https://github.com/project-kelsey/kelsey/issues), with a source if you can. Please leave out anything that could identify a patient.
+To question a score or suggest a source, open an [issue](https://github.com/project-kelsey/kelsey/issues), with a source if you can. Without a GitHub account, write to [kelsey.forecast@gmail.com](mailto:kelsey.forecast@gmail.com). Please leave out anything that could identify a patient.
 
 ## Author
 
