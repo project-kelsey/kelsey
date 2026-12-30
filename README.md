@@ -27,7 +27,7 @@ It is built only from public sources, and every score, source, and formula is sh
 
 ## Status
 
-Kelsey began on November 16, 2026, and finished its trial period on December 17, 2026. It reads its sources twice a week, on Mondays and Thursdays. The method may still change, and `forecast.html` lists the changes to its rules.
+Kelsey began on November 16, 2026. November and December 2026 are its trial period. It reads its sources twice a week, on Mondays and Thursdays. The method may still change, and `forecast.html` lists the changes to its rules.
 
 ## Discuss it
 
