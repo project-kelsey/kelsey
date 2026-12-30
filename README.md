@@ -13,7 +13,7 @@ It is built only from public sources, and every score, source, and formula is sh
   - `readings.csv`: the estimate at each reading, to one decimal, with its low and high values. All readings are calculated for the current end of the forecast.
   - `sources.csv`: every source, with its link, the conditions it bears on, and a note.
   - `kelsey.json`: all of the above in one file, with the dates to watch.
-- `img/`: the photographs on the front page, credited there.
+- `img/`: the photograph on the front page, credited there.
 
 ## How the number is made
 
@@ -45,4 +45,4 @@ Named for Frances Oldham Kelsey. In 1960, newly hired at the FDA, she was given 
 
 - **Text, scores, and compiled data:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [LICENSE-CONTENT.md](LICENSE-CONTENT.md).
 - **Code:** MIT. See [LICENSE-CODE](LICENSE-CODE).
-- Linked sources, quoted passages, and the photographs in `img/` are not covered by either license.
+- Linked sources, quoted passages, and the photograph in `img/` are not covered by either license.

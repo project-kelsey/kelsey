@@ -9,5 +9,5 @@ To give credit, name "Kelsey, by Camilo Erazo", link to https://github.com/proje
 This license does not cover:
 
 - the sources that the pages link to and the passages they quote, which belong to their owners;
-- the photographs in `img/`, which come from the National Library of Medicine and Wikimedia Commons and are credited on the front page;
+- the photograph in `img/`, which comes from the National Library of Medicine, via Wikimedia Commons, and is credited on the front page;
 - the code, which is under the MIT License (see [LICENSE-CODE](LICENSE-CODE)).
