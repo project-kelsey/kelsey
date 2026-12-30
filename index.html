@@ -14,7 +14,7 @@
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{-webkit-text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:54px}
 body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
 a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
 a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
@@ -31,8 +31,9 @@ ul{list-style:none;margin:0;padding:0}
 .lede,.first,.thanks p,blockquote p{text-wrap:balance}
 .small{font-size:15px;color:var(--mute);line-height:1.5}
 
-.top{background:var(--field);color:var(--on-field);padding-top:22px}
-.bar{display:flex;justify-content:space-between;gap:16px;font-size:16px;margin-bottom:clamp(28px,5vw,60px)}
+.stick{position:sticky;top:0;z-index:2;background:var(--field);color:var(--on-field);padding-left:max(5vw,18px,env(safe-area-inset-left,0px));padding-right:max(5vw,18px,env(safe-area-inset-right,0px));box-shadow:0 1px 0 light-dark(#0000001a,#ffffff1f)}
+.top{background:var(--field);color:var(--on-field);padding-top:clamp(24px,4.4vw,54px)}
+.bar{display:flex;justify-content:space-between;gap:16px;font-size:16px;padding-block:14px}
 .bar b{font-weight:600}
 .bar a{padding-block:10px;margin-block:-10px}
 .hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,5vw,76px);align-items:center}
@@ -121,11 +122,15 @@ ul+p{margin-top:16px}
  .cond,.watch{grid-template-columns:minmax(0,1fr)}
  .her{grid-template-columns:minmax(0,.8fr) minmax(0,1fr)}
 }
+@media print{.stick{position:static}}
 </style>
 </head>
 <body>
-<header class="band top"><div class="wrap">
+<nav class="stick" aria-label="Pages"><div class="wrap">
  <div class="bar"><b>Kelsey</b><a href="forecast.html">Full forecast</a></div>
+</div></nav>
+
+<header class="band top"><div class="wrap">
  <div class="hero">
   <div>
    <h1><span>Healthcare in the Age of AI</span> Can we prevent grave harm to patients from AI before it’s too late?</h1>

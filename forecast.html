@@ -14,7 +14,7 @@
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{-webkit-text-size-adjust:100%;scroll-padding-top:20px}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:74px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
 a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
 a:focus-visible,summary:focus-visible,li:focus-visible{outline:3px solid currentColor;outline-offset:3px}
@@ -29,8 +29,9 @@ ul,ol{list-style:none;margin:0;padding:0}
 .wrap{max-width:1120px;margin:0 auto}
 .grey{background:var(--plane2)}
 .small{font-size:15px;color:var(--mute);line-height:1.5}
-.top{padding-top:22px}
-.bar{display:flex;justify-content:space-between;gap:16px;font-size:16px;margin-bottom:clamp(28px,4.4vw,52px)}
+.stick{position:sticky;top:0;z-index:2;background:var(--plane2);padding-left:max(5vw,18px,env(safe-area-inset-left,0px));padding-right:max(5vw,18px,env(safe-area-inset-right,0px));box-shadow:0 1px 0 var(--line)}
+.top{padding-top:clamp(24px,4vw,46px)}
+.bar{display:flex;justify-content:space-between;gap:16px;font-size:16px;padding-block:14px}
 .bar a{padding-block:10px;margin-block:-10px}
 .lede{font-size:clamp(18px,1.7vw,21px);line-height:1.45;margin-top:20px;max-width:58ch}
 .figs{display:grid;grid-template-columns:1.3fr repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:30px 0 16px}
@@ -134,11 +135,15 @@ figcaption{margin-top:10px}
  .dates li{grid-template-columns:minmax(0,1fr)}
  .src ol{padding-left:0}
 }
+@media print{.stick{position:static}}
 </style>
 </head>
 <body>
-<header class="band grey top"><div class="wrap">
+<nav class="stick" aria-label="Pages"><div class="wrap">
  <div class="bar"><b>Kelsey</b><a href="index.html">Back to the front page</a></div>
+</div></nav>
+
+<header class="band grey top"><div class="wrap">
  <h1>The full forecast: every score and source</h1>
  <p class="lede"><b>35%</b> is Kelsey’s estimate, as of December 28, 2026, of the chance that, by the end of December 2028, a serious case of patient harm linked to AI makes national news in the United States, is investigated by an authority, and forces institutions to respond.</p>
  <p class="lede">By these scores, most safeguards are weak, which raises the estimate. The outside witnesses who could bring a case to light are only partly at work, which holds it down.</p>
