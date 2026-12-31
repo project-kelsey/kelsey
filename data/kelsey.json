@@ -14,7 +14,7 @@
   ]
  },
  "estimate": {
-  "date": "2026-12-28",
+  "date": "2026-12-31",
   "estimate": 35.3,
   "low": 29.5,
   "high": 41.2,
@@ -162,6 +162,16 @@
    "low": 29.5,
    "high": 41.2,
    "changes": []
+  },
+  {
+   "number": 15,
+   "date": "2026-12-31",
+   "safeguards": 0.792,
+   "witnesses": 0.562,
+   "estimate": 35.3,
+   "low": 29.5,
+   "high": 41.2,
+   "changes": []
   }
  ],
  "conditions": [
@@ -279,13 +289,14 @@
    "score": 0.5,
    "score_0_means": "No lawsuits over clinical AI",
    "score_1_means": "Harm lawsuits with access to audit logs",
-   "why": "Lawsuits against health systems over scribes are about consent, not harm. The discovery route works against a payer's algorithm, which Kelsey does not count. The hospital's response in the federal scribe suit [34], due on December 15, was extended to a date not yet known. Harm lawsuits over an AI-enhanced sinus surgery navigation system [47] were still ongoing when last reported, but no docket or sign of discovery was found, so the score stays at 0.5.",
+   "why": "Lawsuits against health systems over scribes are about consent, not harm. The discovery route works against a payer's algorithm, which Kelsey does not count. The hospital's response in the federal scribe suit [34], due on December 15, was extended to a date not yet known. Harm lawsuits over an AI-enhanced sinus surgery navigation system [47] were still ongoing when last reported, but no docket or sign of discovery was found, so the score stays at 0.5. Another consent suit was filed on December 28, 2026, in federal court in Chicago [51].",
    "sources": [
     10,
     13,
     29,
     34,
-    47
+    47,
+    51
    ],
    "last_change": "2026-11-16"
   },
@@ -1940,6 +1951,38 @@
     null
    ],
    "note": "Not an alert: a literature review, with no patient harm case and no error figures of its own. Read in abstract only. To be weighed on January 4, 2027."
+  },
+  {
+   "number": 51,
+   "code": "gr14-01",
+   "date": "December 28, 2026",
+   "country": "United States",
+   "title": "Another class action over an ambient scribe allegedly used without consent, this one in federal court in Chicago against an academic medical center; the complaint says the tool has been in use there since 2024, and alleges that recordings trained the vendor's AI",
+   "url": "https://www.courtlistener.com/docket/75574294/case/",
+   "more": [
+    {
+     "label": "news report, December 31, 2026",
+     "url": "https://ppc.land/the-hospital-said-it-always-asks-before-recording-a-patient-says-nobody-did/"
+    }
+   ],
+   "bears_on": [
+    {
+     "condition": 7,
+     "code": "Z5",
+     "name": "Lawsuits open the records",
+     "points": "up",
+     "note": "a lawsuit over consent, with no claim of physical harm: not enough to move the score, however many there are"
+    }
+   ],
+   "criteria": [
+    false,
+    null,
+    false,
+    null,
+    null,
+    null
+   ],
+   "note": "Harm limited to consent and privacy does not count, so this is not an alert. No court has ruled on these claims."
   }
  ]
 }
